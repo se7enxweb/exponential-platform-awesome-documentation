@@ -1,0 +1,273 @@
+{
+ "accounts": [
+  {
+   "login": "se7enxweb",
+   "detailed": true,
+   "about": "The home of 7x and Exponential: the kernel, Exponential Layouts, Velocity, the SDKs, every maintained extension and the forks 7x keeps alive."
+  },
+  {
+   "login": "ezpublishlegacyprojects",
+   "about": "Archive of the Exponential projects forge (projects.exponential.earth): community extensions and projects kept since the early days."
+  },
+  {
+   "login": "ezpublishlegacy",
+   "about": "Archive of Exponential legacy extensions and libraries kept by 7x."
+  },
+  {
+   "login": "brookinsconsulting",
+   "about": "Brookins Consulting, the company 7x grew out of: extensions, tools and solutions from many years of Exponential work."
+  },
+  {
+   "login": "ezecosystem",
+   "about": "Archive of the wider Exponential ecosystem: bundles, tools and community projects."
+  },
+  {
+   "login": "exponentialcms",
+   "about": "Organization of the Exponential project."
+  },
+  {
+   "login": "7xWeb",
+   "about": "Organization of 7x."
+  },
+  {
+   "login": "exponentialcommunity",
+   "about": "Organization of the Exponential community."
+  }
+ ],
+ "never_list": "^alpha[.-]|\\balpha\\.[a-z0-9-]+\\.",
+ "upstream_names": "bundle|ezplatform|ibexa|^layouts-|^content-browser|symfony|^platform|^admin-ui|-kernel$|^netgen-|^media-site|^site-|^ng[a-z]*-bundle|^rest$|^user$|^core|^search$|^solr$|^http-cache$|^graphql|^openapi|^rector|^messenger|^design-|^fieldtype-|^standard-design$|^system-info$|^i18n$|^diff$|^flysystem$|^twig$|^twig-|^polyfill|^php-parser$|^composer|^doctrine|^nusoap$|^adminneo$",
+ "extension_words": "e[zZ] ?publish|exponential|\\bextension\\b|legacy|datatype|template operator|ezjscore|\\bez[a-z]",
+ "fallback": "p-libs",
+ "fallback_other": "p-libs",
+ "intro": "> A curated list of Exponential Platform repositories: the Platform distributions (Legacy, Nexus, DXP), the legacy bridge, Exponential Layouts for the Platform, Ibexa, eZ Platform and Netgen bundles and their forks, and the Symfony-side libraries they need.",
+ "intro2": "Exponential Platform is the Symfony-based line of Exponential, maintained by 7x next to Exponential 6. This list is built from the public metadata of each repository by a script in this repository and rebuilt every week. Bundles are grouped by the Platform line their composer.json requires. Every entry shows its official status; open an entry to read its summary.",
+ "legend_intro": "The status of each entry comes from the public metadata of its repository: the GitHub topics `supported`, `approved`, `community` or `deprecated`, else `extra.exponential.status` in composer.json, else `<status>` in extension.xml. Official means the label 7x, CJW and the Exponential project give a package on their Official Status List. Installed by default means the composer.json of the kernel or of its PHP floor metapackage requires the package.",
+ "whole_list_intro": "The [whole list](WHOLE_LIST.md) shows every public Platform repository of every 7x GitHub account as one outline per account, grouped by category and sorted by name, without pagination.",
+ "parent_summaries": {
+  "Bundles by Platform line": "Bundles whose composer.json requires a specific Platform line: Ibexa (ibexa/*), eZ Platform (ezsystems/ezplatform-kernel, ezsystems/ezpublish-kernel). The newest line a bundle supports decides its section.",
+  "Bundles without a stated line": "Bundles whose composer.json names no Platform line, grouped by who wrote them."
+ },
+ "readme_order": [
+  "p-dist",
+  "p-legacy",
+  "p-layouts",
+  "p-ibexa5",
+  "p-ibexa4",
+  "p-ibexa3",
+  "p-ezp2",
+  "p-ezp1",
+  "p-p5",
+  "p-docs",
+  "p-tools",
+  "p-netgen",
+  "p-ibexa",
+  "p-community",
+  "p-libs"
+ ],
+ "categories": [
+  {
+   "id": "p-dist",
+   "title": "Distributions and kernels",
+   "names": [
+    "^exponential-platform",
+    "^exponential-kernel$",
+    "^cjw-exponential-(platform|media)",
+    "skeleton",
+    "starter",
+    "^ezplatform$",
+    "^ezplatform-ee",
+    "^media-site",
+    "^ezpublish-kernel$",
+    "^netgen-ezpublish-kernel$",
+    "^ezplatform-kernel$",
+    "^prime$",
+    "^ezpublish-community",
+    "^NetgenDemoSiteApp$"
+   ],
+   "summary": "The Exponential Platform distributions (Legacy, Nexus, DXP) with their skeletons and starters, the CJW Nexus edition, and the Platform kernels and reference sites they are built from.",
+   "detailed": true
+  },
+  {
+   "id": "p-legacy",
+   "title": "Legacy bridge",
+   "names": [
+    "legacy",
+    "Legacy"
+   ],
+   "summary": "The bridge that runs the Exponential legacy kernel inside a Platform installation, and the bundles that build on it: legacy-aware site bundles, settings and workflow bridges.",
+   "detailed": true
+  },
+  {
+   "id": "p-layouts",
+   "title": "Layouts and content browser",
+   "names": [
+    "^layouts-",
+    "^content-browser",
+    "^query-translator",
+    "^SevenxExpPlatformNG"
+   ],
+   "summary": "Netgen Layouts for the Platform: the layout engine, its UI, the content browser, the Platform adapters and query handlers, and the 7x tools around them.",
+   "detailed": true
+  },
+  {
+   "id": "p-ibexa5",
+   "title": "Ibexa 5",
+   "parent": "Bundles by Platform line",
+   "lines": [
+    "ibexa5"
+   ],
+   "summary": "Bundles that require Ibexa 5 packages (ibexa/* 5.x).",
+   "detailed": true
+  },
+  {
+   "id": "p-ibexa4",
+   "title": "Ibexa 4",
+   "parent": "Bundles by Platform line",
+   "lines": [
+    "ibexa4"
+   ],
+   "summary": "Bundles that require Ibexa 4 packages (ibexa/* 4.x), the line of Exponential Platform DXP 4.6.",
+   "detailed": true
+  },
+  {
+   "id": "p-ibexa3",
+   "title": "Ibexa 3 and eZ Platform 3",
+   "parent": "Bundles by Platform line",
+   "lines": [
+    "ibexa3"
+   ],
+   "summary": "Bundles for eZ Platform 3 and Ibexa 3 (ezsystems/ezplatform-kernel, ibexa/* 3.x).",
+   "detailed": true
+  },
+  {
+   "id": "p-ezp2",
+   "title": "eZ Platform 2",
+   "parent": "Bundles by Platform line",
+   "lines": [
+    "ezp2"
+   ],
+   "summary": "Bundles for eZ Platform 2 (ezsystems/ezpublish-kernel 7.x).",
+   "detailed": true
+  },
+  {
+   "id": "p-ezp1",
+   "title": "eZ Platform 1",
+   "parent": "Bundles by Platform line",
+   "lines": [
+    "ezp1"
+   ],
+   "summary": "Bundles for eZ Platform 1 (ezsystems/ezpublish-kernel 6.x).",
+   "detailed": true
+  },
+  {
+   "id": "p-p5",
+   "title": "Platform 5 (Symfony kernel 5.x)",
+   "parent": "Bundles by Platform line",
+   "lines": [
+    "p5"
+   ],
+   "summary": "Bundles for the first Symfony-based kernel line (ezsystems/ezpublish-kernel 5.x).",
+   "detailed": true
+  },
+  {
+   "id": "p-docs",
+   "title": "Documentation",
+   "words": "\\bdocs?\\b|documentation|tutorial|summercamp|summit|cookbook|example",
+   "names": [
+    "docs$",
+    "^summercamp",
+    "^summit",
+    "tutorial",
+    "^Ibexa-documentation",
+    "^ibexa-documentation",
+    "example"
+   ],
+   "summary": "Documentation, tutorials, examples and conference material for the Platform line.",
+   "detailed": true
+  },
+  {
+   "id": "p-tools",
+   "title": "Tooling and development",
+   "names": [
+    "recipes$",
+    "installer",
+    "docker",
+    "vagrant",
+    "code-style",
+    "coding-standard",
+    "^rector",
+    "gh-workflows",
+    "^flex",
+    "launchpad",
+    "development-setup",
+    "eslint",
+    "^sevenx_exponential_platform",
+    "postman"
+   ],
+   "summary": "Recipes, installers, coding standards, Docker and Vagrant setups, CI workflows and the database translator for Platform projects.",
+   "detailed": true
+  },
+  {
+   "id": "p-netgen",
+   "title": "Netgen bundles",
+   "parent": "Bundles without a stated line",
+   "names": [
+    "^Netgen",
+    "^netgen",
+    "^ng"
+   ],
+   "parents": "^(netgen|netgen-layouts)$",
+   "summary": "Bundles by Netgen: site API, information collection, remote media, enhanced selection, open graph and more.",
+   "detailed": true
+  },
+  {
+   "id": "p-ibexa",
+   "title": "Ibexa and eZ Systems bundles",
+   "parent": "Bundles without a stated line",
+   "names": [
+    "^ezplatform",
+    "^ibexa",
+    "^ez-",
+    "^Ibexa"
+   ],
+   "parents": "^(ibexa|ezsystems)$",
+   "summary": "Bundles and components by Ibexa and eZ Systems: the admin UI, REST, GraphQL, rich text, search, HTTP cache, design engine and the other parts of the Platform.",
+   "detailed": true
+  },
+  {
+   "id": "p-community",
+   "title": "Community bundles",
+   "parent": "Bundles without a stated line",
+   "words": "bundle|ez ?platform|ibexa|\\bez",
+   "names": [
+    "Bundle$",
+    "bundle",
+    "^NovaeZ",
+    "^Ez",
+    "^ez",
+    "^Eab",
+    "^Edgar",
+    "^AlmaviaCX",
+    "^Cjw"
+   ],
+   "summary": "Bundles by the Platform community: Novactive, Kaliop, Open Wide, CJW, Almavia CX, Edgar and many more vendors.",
+   "detailed": true
+  },
+  {
+   "id": "p-libs",
+   "title": "Symfony-side libraries",
+   "summary": "Symfony bundles and components, Doctrine, Twig, GraphQL, OpenAPI, Flysystem and other libraries that the Platform line depends on, kept installable by 7x.",
+   "detailed": true
+  }
+ ],
+ "default_sources": [
+  "https://raw.githubusercontent.com/se7enxweb/exponential/HEAD/composer.json",
+  "https://raw.githubusercontent.com/se7enxweb/exponential-php-floor/HEAD/composer.json"
+ ],
+ "domain": "platform",
+ "title": "Awesome Exponential Platform",
+ "see_also": "Looking for Exponential (the kernel, its extensions, designs and site packages)? See [Awesome Exponential](https://github.com/se7enxweb/exponential-extensions-awesome-documentation).",
+ "whole_title": "Whole list of Exponential Platform repositories",
+ "whole_lead": "Every public, non-archived Exponential Platform, Ibexa, eZ Platform, Netgen and Symfony-side repository of every GitHub account of 7x and the Exponential project.",
+ "see_also_whole": "The curated list with summaries and status is the [README](README.md). Exponential (kernel line) repositories are in the [Awesome Exponential whole list](https://github.com/se7enxweb/exponential-extensions-awesome-documentation/blob/main/WHOLE_LIST.md)."
+}

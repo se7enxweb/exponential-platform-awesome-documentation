@@ -1,0 +1,43 @@
+{
+ "accounts": {
+  "7xWeb": 0,
+  "brookinsconsulting": 103,
+  "exponentialcms": 0,
+  "exponentialcommunity": 0,
+  "ezecosystem": 223,
+  "ezpublishlegacy": 141,
+  "ezpublishlegacyprojects": 0,
+  "se7enxweb": 411
+ },
+ "ambiguous": {
+  "strong": 0,
+  "weak": 167
+ },
+ "built": "2026-12-08",
+ "lists": {
+  "exponential": 2531,
+  "none": 61,
+  "platform": 878
+ },
+ "primary_by_category": {
+  "Community bundles": 96,
+  "Distributions and kernels": 30,
+  "Documentation": 14,
+  "Ibexa 3 and eZ Platform 3": 16,
+  "Ibexa 4": 34,
+  "Ibexa 5": 24,
+  "Ibexa and eZ Systems bundles": 43,
+  "Layouts and content browser": 24,
+  "Legacy bridge": 9,
+  "Netgen bundles": 26,
+  "Platform 5 (Symfony kernel 5.x)": 7,
+  "Symfony-side libraries": 30,
+  "Tooling and development": 25,
+  "eZ Platform 1": 8,
+  "eZ Platform 2": 25
+ },
+ "primary_by_status": {
+  "community": 2,
+  "pending": 409
+ }
+}

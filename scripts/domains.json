@@ -1,0 +1,150 @@
+{
+ "about": "Shared classifier of the two Awesome Exponential lists. The first rule that matches decides whether a repository belongs to the Exponential list, the Exponential Platform list, or neither (left out). Keep this file identical in se7enxweb/exponential-extensions-awesome-documentation and se7enxweb/exponential-platform-awesome-documentation, so every repository appears in exactly one list. A repository is logged as ambiguous (data/classification.json) when strong evidence for the other list also matched: files, composer type, composer require or topics. Names, words, fork parents and accounts are weak hints and never make a repository ambiguous.",
+ "rules": [
+  {
+   "domain": "platform",
+   "why": "name: Platform distribution, legacy bridge or Platform tool",
+   "names": [
+    "^exponential-platform",
+    "^exponential-kernel$",
+    "^cjw-exponential-(platform|media)",
+    "^SevenxExpPlatform",
+    "^sevenx_exponential_platform",
+    "^sevenx-recipes$",
+    "^LegacyBridge$",
+    "legacy-bridge",
+    "^platform-legacy",
+    "^ezplatform",
+    "^ibexa",
+    "^Ibexa",
+    "^layouts-",
+    "^content-browser",
+    "^media-site",
+    "^site-(bundle|legacy-bundle|installer-bundle|generator-bundle)$",
+    "^ezpublish-kernel$",
+    "^netgen-ezpublish-kernel$",
+    "^ezpublish-community",
+    "^prime$",
+    "^mediata-ezpage-fieldtype-bundle$",
+    "^query-translator",
+    "^ComposerParameterHandler$",
+    "^Payum$",
+    "^NetgenDemoSiteApp$",
+    "^ez5-",
+    "^ezpublish5"
+   ]
+  },
+  {
+   "domain": "exponential",
+   "why": "name: Exponential kernel, distribution, SDK or tool",
+   "names": [
+    "^exponential$",
+    "^exponential-(kernel-legacy|lib-legacy|starter|basic|php-floor|installer|legacy-installer|velocity|editor-assets|community|demo-site-static|static-)",
+    "^exponentialbasic",
+    "^ezpublish-legacy",
+    "^exponentialcms-",
+    "^create-exponentialcms",
+    "^explayouts",
+    "^expsite_",
+    "^expquery_translator$",
+    "^exp_",
+    "^expui$",
+    "^expwt$",
+    "^expai$",
+    "^expqueue$",
+    "^exppaystack$",
+    "^expchangeclass$",
+    "^tron$",
+    "^xne$",
+    "^doc\\.",
+    "\\.exponential\\.earth$",
+    "^Book-",
+    "^mirror\\.exponential",
+    "^sdc_pusher$",
+    "-ezpackage$"
+   ]
+  },
+  {
+   "domain": "exponential",
+   "why": "files: ezinfo.php or extension.xml (Exponential extension)",
+   "files": [
+    "ezinfo",
+    "extxml"
+   ],
+   "strong": true
+  },
+  {
+   "domain": "platform",
+   "why": "composer type: Symfony bundle",
+   "composer_types": [
+    "symfony-bundle",
+    "ezplatform-bundle",
+    "ibexa-bundle",
+    "symfony-project"
+   ],
+   "strong": true
+  },
+  {
+   "domain": "exponential",
+   "why": "composer type: Exponential extension or package",
+   "composer_types": [
+    "exponential-extension",
+    "ezpublish-legacy-extension",
+    "ezpublish-legacy",
+    "ezpublish-legacy-package",
+    "exponential-legacy-extension",
+    "ezpublish-legacy-project"
+   ],
+   "strong": true
+  },
+  {
+   "domain": "platform",
+   "why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework",
+   "require": "^(ibexa/|ezsystems/(ezplatform|ezpublish-kernel|ez-support-tools|repository-forms|ezstudio|ez-matrix|platform-ui|legacy-bridge)|netgen/(layouts|content-browser|ibexa|ezplatform|site-api|remote-media|information-collection|tagsbundle|metadata|open-graph|admin-ui|enhanced-selection|birthday|site-bundle|toolbar)|symfony/(framework-bundle|symfony$|http-kernel|dependency-injection)|sensio/)",
+   "strong": true
+  },
+  {
+   "domain": "exponential",
+   "why": "topic: exponential-extension",
+   "topics": [
+    "exponential-extension"
+   ],
+   "strong": true
+  },
+  {
+   "domain": "exponential",
+   "why": "files: settings/ tree (Exponential extension layout)",
+   "files": [
+    "settings"
+   ],
+   "strong": true
+  },
+  {
+   "domain": "platform",
+   "why": "words: bundle, eZ Platform, Ibexa, Symfony",
+   "words": "bundle\\b|ez ?platform|\\bibexa|symfony|platform ?ui|\\bdxp\\b|netgen layouts|sylius"
+  },
+  {
+   "domain": "exponential",
+   "why": "words: Exponential, eZ Publish, legacy extension",
+   "words": "e[zZ] ?publish|exponential|\\blegacy\\b|\\bextension\\b|datatype|template operator|ezjscore|\\bez[a-z]{3,}|^ez[-_]|projects\\.ez\\.no|share\\.ez\\.no"
+  },
+  {
+   "domain": "platform",
+   "why": "fork of a Symfony-side library",
+   "parents": "^(symfony|doctrine|twigphp|sensiolabs|KnpLabs|FriendsOfSymfony|nikic|composer|platformsh|ibexa|ezsystems|netgen|netgen-layouts|Novactive|kaliop-uk|lolautruche|code-rhapsodie|KeyteqLabs|Keyteq|eab-dev|Open-Wide|arfaram|bdunogier|tutei|emodric|heliopsis|dspe|tedious)$"
+  },
+  {
+   "domain": "exponential",
+   "why": "fork of an Exponential library (Zeta Components) or legacy extension vendor",
+   "parents": "^(zetacomponents|OpencontentCoop|Opencontent|brookinsconsulting|xrowgmbh|nxc|mugoweb|crevillo|cjw-network|holzweg|trentinodigitale|ezcommunity|gggeek|ezpublishlegacy|ezpublishlegacyprojects|todomagichere)$"
+  },
+  {
+   "domain": "exponential",
+   "why": "account: archive of the Exponential projects forge",
+   "accounts": [
+    "ezpublishlegacyprojects"
+   ]
+  }
+ ]
+}
