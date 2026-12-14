@@ -123,7 +123,7 @@ query($login: String!, $after: String, $n: Int!) {
       totalCount
       pageInfo { hasNextPage endCursor }
       nodes {
-        name description url isFork isArchived isPrivate pushedAt
+        name description url homepageUrl isFork isArchived isPrivate pushedAt
         primaryLanguage { name }
         repositoryTopics(first: 20) { nodes { topic { name } } }
         parent { nameWithOwner }
@@ -164,6 +164,7 @@ def slim(r, detailed):
     out = {
         "name": r["name"],
         "description": (r.get("description") or "").strip(),
+        "homepage": (r.get("homepageUrl") or "").strip(),
         "url": r["url"],
         "fork": r["isFork"],
         "archived": r["isArchived"],
@@ -580,11 +581,17 @@ def entry(r, detailed=True):
         used += len(p)
         out.append("  " + p)
         out.append("")
-    out.append("  " + esc(" · ".join(facts) if facts else "No package metadata."))
+    tail = esc(" · ".join(facts) if facts else "No package metadata.")
+    if PACKAGIST.match(r.get("homepage") or ""):
+        tail += " · [Packagist](%s)" % r["homepage"]
+    out.append("  " + tail)
     out.append("")
     out.append("  </details>")
     out.append("")
     return out
+
+
+PACKAGIST = re.compile(r"^https://packagist\.org/packages/[\w.-]+/[\w.-]+$")
 
 
 def write(path, text):
