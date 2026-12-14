@@ -1,10 +1,10 @@
 # se7enxweb
 
-The home of 7x and Exponential: the kernel, Exponential Layouts, Velocity, the SDKs, every maintained extension and the forks 7x keeps alive. 411 of its public repositories belong to this list; see [github.com/se7enxweb](https://github.com/se7enxweb) for the account.
+The home of 7x and Exponential: the kernel, Exponential Layouts, Velocity, the SDKs, every maintained extension and the forks 7x keeps alive. 412 of its public repositories belong to this list; see [github.com/se7enxweb](https://github.com/se7enxweb) for the account.
 
 Back to the [whole list](../WHOLE_LIST.md) or the [curated list](../README.md).
 
-Contents: [Distributions and kernels (30)](#distributions-and-kernels) · [Legacy bridge (9)](#legacy-bridge) · [Layouts and content browser (24)](#layouts-and-content-browser) · [Ibexa 5 (24)](#ibexa-5) · [Ibexa 4 (34)](#ibexa-4) · [Ibexa 3 and eZ Platform 3 (16)](#ibexa-3-and-ez-platform-3) · [eZ Platform 2 (25)](#ez-platform-2) · [eZ Platform 1 (8)](#ez-platform-1) · [Platform 5 (Symfony kernel 5.x) (7)](#platform-5-symfony-kernel-5x) · [Documentation (14)](#documentation) · [Tooling and development (25)](#tooling-and-development) · [Netgen bundles (26)](#netgen-bundles) · [Ibexa and eZ Systems bundles (43)](#ibexa-and-ez-systems-bundles) · [Community bundles (96)](#community-bundles) · [Symfony-side libraries (30)](#symfony-side-libraries)
+Contents: [Distributions and kernels (31)](#distributions-and-kernels) · [Legacy bridge (9)](#legacy-bridge) · [Layouts and content browser (24)](#layouts-and-content-browser) · [Ibexa 5 (24)](#ibexa-5) · [Ibexa 4 (34)](#ibexa-4) · [Ibexa 3 and eZ Platform 3 (16)](#ibexa-3-and-ez-platform-3) · [eZ Platform 2 (25)](#ez-platform-2) · [eZ Platform 1 (8)](#ez-platform-1) · [Platform 5 (Symfony kernel 5.x) (7)](#platform-5-symfony-kernel-5x) · [Documentation (14)](#documentation) · [Tooling and development (25)](#tooling-and-development) · [Netgen bundles (26)](#netgen-bundles) · [Ibexa and eZ Systems bundles (43)](#ibexa-and-ez-systems-bundles) · [Community bundles (96)](#community-bundles) · [Symfony-side libraries (30)](#symfony-side-libraries)
 
 ## Distributions and kernels
 
@@ -13,6 +13,7 @@ Contents: [Distributions and kernels (30)](#distributions-and-kernels) · [Legac
 - [cjw-exponential-platform-nexus-starter](https://github.com/se7enxweb/cjw-exponential-platform-nexus-starter) - This CJW Exponential Platform Nexus Starter is a ready to run installation of Exponential Platform Nexus 1.0.0.6 (Fine tuned for SQLite ...
 - [exponential-kernel](https://github.com/se7enxweb/exponential-kernel) - Kernel (Repository, MVC layer, REST) for Exponential Platform.
 - [exponential-platform](https://github.com/se7enxweb/exponential-platform) - 7x Exponential Platform 3.2.9 CMS / DXP based on the last free versions of eZ Platform. Symfony / New Stack Only.
+- [exponential-platform-awesome-documentation](https://github.com/se7enxweb/exponential-platform-awesome-documentation) - Exponential Platform Awesome! A curated "Awesome" list of Exponential Platform repos, bundles for a Stable Internet + ...
 - [exponential-platform-dxp](https://github.com/se7enxweb/exponential-platform-dxp) - 7x Exponential Platform DXP Meta Package (v5/v4; Maintained by 7x; Provides Freedom Enabled Version of Ibexa DXP OSS) /.
 - [exponential-platform-dxp-php-floor](https://github.com/se7enxweb/exponential-platform-dxp-php-floor) - PHP-version floor metapackage for Exponential Platform DXP 4.6 skeletons (pulls patched graphql-php on PHP 7.4).
 - [exponential-platform-dxp-skeleton](https://github.com/se7enxweb/exponential-platform-dxp-skeleton) - 7x Exponential Platform DXP 2.0.0.2 (Skeleton; v5; Maintained by 7x; Provides Ibexa DXP OSS 5.0.6) Ready right now for installation ...

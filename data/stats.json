@@ -7,21 +7,21 @@
   "ezecosystem": 223,
   "ezpublishlegacy": 141,
   "ezpublishlegacyprojects": 0,
-  "se7enxweb": 411
+  "se7enxweb": 412
  },
  "ambiguous": {
   "strong": 0,
   "weak": 167
  },
- "built": "2026-12-08",
+ "built": "2026-12-14",
  "lists": {
-  "exponential": 2531,
-  "none": 61,
-  "platform": 878
+  "exponential": 2540,
+  "none": 66,
+  "platform": 879
  },
  "primary_by_category": {
   "Community bundles": 96,
-  "Distributions and kernels": 30,
+  "Distributions and kernels": 31,
   "Documentation": 14,
   "Ibexa 3 and eZ Platform 3": 16,
   "Ibexa 4": 34,
@@ -38,6 +38,6 @@
  },
  "primary_by_status": {
   "community": 2,
-  "pending": 409
+  "pending": 410
  }
 }

@@ -94,6 +94,20 @@ The Exponential Platform distributions (Legacy, Nexus, DXP) with their skeletons
 
   </details>
 
+- [exponential-platform-awesome-documentation](https://github.com/se7enxweb/exponential-platform-awesome-documentation) - Exponential Platform Awesome! A curated "Awesome" list of Exponential Platform repos, bundles for a Stable Internet + GNU/Linux/PHP/EXP/Platform.
+
+  <details><summary>⏳ Status pending</summary>
+
+  Looking for Exponential (the kernel, its extensions, designs and site packages)? See Awesome Exponential.
+
+  Exponential Platform is the Symfony-based line of Exponential, maintained by 7x next to Exponential 6. This list is built from the public metadata of each repository by a script in this repository and rebuilt every week.
+
+  The status of each entry comes from the public metadata of its repository: the GitHub topics supported, approved, community or deprecated, else extra.exponential.status in composer.json, else in extension.xml.
+
+  Python
+
+  </details>
+
 - [exponential-platform-dxp](https://github.com/se7enxweb/exponential-platform-dxp) - 7x Exponential Platform DXP Meta Package (v5/v4; Maintained by 7x; Provides Freedom Enabled Version of Ibexa DXP OSS) /.
 
   <details><summary>⏳ Status pending</summary>
