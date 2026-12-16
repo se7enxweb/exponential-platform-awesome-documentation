@@ -104,6 +104,13 @@
    "strong": true
   },
   {
+   "domain": "platform",
+   "why": "name: Symfony bundle (a Platform bundle keeps its place when it also carries the exponential-extension topic)",
+   "names": [
+    "(?i)bundles?$"
+   ]
+  },
+  {
    "domain": "exponential",
    "why": "topic: exponential-extension",
    "topics": [
