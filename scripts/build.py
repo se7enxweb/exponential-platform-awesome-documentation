@@ -489,10 +489,12 @@ PENDING = ("⏳", "Status pending")
 
 
 def status_of(r):
-    """Public sources only: GitHub topics, then composer.json, then extension.xml."""
+    """GitHub topics, then status_overrides in config.json, then composer.json, then extension.xml."""
     for key, _, _ in STATUS:
         if key in r["topics"]:
             return key
+    if r.get("status_override") in ("supported", "approved", "community", "deprecated"):
+        return r["status_override"]
     comp = (r.get("composer") or {}).get("status")
     if comp in ("supported", "approved", "community", "deprecated"):
         return comp
@@ -517,10 +519,12 @@ def badges(r):
     return out
 
 
-def legend():
+def legend(pending=False):
+    """The pending mark is explained only where an entry actually shows it."""
     items = ["%s %s" % (icon, label) for _, icon, label in STATUS]
     items.append("%s %s" % DEFAULT)
-    items.append("%s %s (no public status label yet)" % PENDING)
+    if pending:
+        items.append("%s %s (no public status label yet)" % PENDING)
     return " · ".join(items)
 
 
@@ -642,7 +646,7 @@ def build_readme(cfg, repos):
     lines.append("")
     lines.append(cfg["legend_intro"])
     lines.append("")
-    lines.append(legend())
+    lines.append(legend(any(status_of(r) is None for r in repos)))
     lines.append("")
     seen_parent = set()
     for cid in order:
@@ -796,6 +800,7 @@ def main():
             r.setdefault("summary", [])
             r.setdefault("files", [])
             r["account"] = login
+            r["status_override"] = (cfg.get("status_overrides") or {}).get("%s/%s" % (login, r["name"]))
             dom, why, amb = domain_of(r, domains)
             classified.append({"account": login, "name": r["name"], "list": dom or "none", "why": why, "ambiguous": amb})
             if dom != cfg["domain"]:
