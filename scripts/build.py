@@ -341,7 +341,7 @@ def sentence(desc):
 
 def esc(text):
     """Markdown-safe inline text."""
-    return text.replace("|", "/").replace("[", "(").replace("]", ")").replace("<", "(").replace(">", ")")
+    return text.replace("|", "/").replace("[", "(").replace("]", ")").replace("<", "&lt;").replace(">", "&gt;")
 
 
 def php_words(constraint):
