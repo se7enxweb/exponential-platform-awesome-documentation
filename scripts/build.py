@@ -517,10 +517,12 @@ def badges(r):
     return out
 
 
-def legend():
+def legend(pending=False):
+    """The pending mark is explained only where an entry actually shows it."""
     items = ["%s %s" % (icon, label) for _, icon, label in STATUS]
     items.append("%s %s" % DEFAULT)
-    items.append("%s %s (no public status label yet)" % PENDING)
+    if pending:
+        items.append("%s %s (no public status label yet)" % PENDING)
     return " · ".join(items)
 
 
@@ -642,7 +644,7 @@ def build_readme(cfg, repos):
     lines.append("")
     lines.append(cfg["legend_intro"])
     lines.append("")
-    lines.append(legend())
+    lines.append(legend(any(status_of(r) is None for r in repos)))
     lines.append("")
     seen_parent = set()
     for cid in order:
