@@ -7,39 +7,39 @@
   "ezecosystem": 223,
   "ezpublishlegacy": 141,
   "ezpublishlegacyprojects": 0,
-  "se7enxweb": 417
+  "se7enxweb": 432
  },
  "ambiguous": {
-  "strong": 104,
-  "weak": 57
+  "strong": 103,
+  "weak": 58
  },
- "built": "2026-12-14",
+ "built": "2026-12-20",
  "lists": {
-  "exponential": 2552,
-  "none": 66,
-  "platform": 884
+  "exponential": 2606,
+  "none": 67,
+  "platform": 899
  },
  "primary_by_category": {
-  "Community bundles": 98,
+  "Community bundles": 102,
   "Distributions and kernels": 31,
-  "Documentation": 14,
-  "Ibexa 3 and eZ Platform 3": 16,
-  "Ibexa 4": 34,
-  "Ibexa 5": 27,
-  "Ibexa and eZ Systems bundles": 43,
+  "Documentation": 12,
+  "Ibexa 3 and eZ Platform 3": 19,
+  "Ibexa 4": 17,
+  "Ibexa 5": 7,
+  "Ibexa and eZ Systems bundles": 70,
   "Layouts and content browser": 24,
   "Legacy bridge": 9,
-  "Netgen bundles": 26,
+  "Netgen bundles": 41,
   "Platform 5 (Symfony kernel 5.x)": 7,
-  "Symfony-side libraries": 30,
-  "Tooling and development": 25,
+  "Symfony-side libraries": 33,
+  "Tooling and development": 27,
   "eZ Platform 1": 8,
   "eZ Platform 2": 25
  },
  "primary_by_status": {
-  "community": 178,
+  "community": 177,
   "deprecated": 1,
-  "pending": 233,
-  "supported": 5
+  "pending": 248,
+  "supported": 6
  }
 }
