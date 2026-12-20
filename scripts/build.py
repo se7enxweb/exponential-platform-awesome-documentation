@@ -344,6 +344,14 @@ def esc(text):
     return text.replace("|", "/").replace("[", "(").replace("]", ")").replace("<", "(").replace(">", ")")
 
 
+def php_words(constraint):
+    """A Composer PHP constraint in words: esc() would turn ">=8.1" into ")=8.1"."""
+    c = re.sub(r"\s*\|\|?\s*", " or ", constraint.strip())
+    for op, word in ((">=", "≥ "), ("<=", "≤ "), (">", "above "), ("<", "below ")):
+        c = c.replace(op, word)
+    return re.sub(r"\s+", " ", c).strip()
+
+
 # --------------------------------------------------------------------------
 # Categories
 # --------------------------------------------------------------------------
@@ -555,7 +563,7 @@ def entry(r, detailed=True):
     if comp.get("name"):
         facts.append("Composer: `%s`" % comp["name"])
     if comp.get("php"):
-        facts.append("PHP %s" % re.sub(r"\s*\|\|?\s*", " or ", comp["php"]))
+        facts.append("PHP %s" % php_words(comp["php"]))
     if comp.get("license"):
         facts.append("License: %s" % comp["license"])
     if r.get("language"):
