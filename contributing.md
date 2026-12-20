@@ -23,6 +23,13 @@ opens a pull request with the changes.
 - Give the repository a clear description: one sentence that says what it does, starting with a capital letter.
 - Status labels (`supported`, `approved`, `community`, `deprecated`) are given by 7x and the Exponential
   project only. Please do not add them yourself.
+- 7x sets a label as a GitHub topic on the repository. Only when a repository cannot take another topic
+  (GitHub allows 20) does it go in `status_overrides` in `scripts/config.json` instead (`"owner/name": "<status>"`);
+  a topic always wins over that map.
+- How 7x chooses the label: `supported` for a package installed by default or with a 7x release; `approved`
+  for a 7x fork without a release yet; `community` for any other repository; `deprecated` only with
+  concrete evidence that it cannot work or is superseded (for example a maintainer naming its replacement).
+  Age or inactivity alone never makes a package deprecated: old extensions usually still work.
 
 ## Pull requests
 
