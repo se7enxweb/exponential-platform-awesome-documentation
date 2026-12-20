@@ -772,6 +772,13 @@
 {
 "account": "se7enxweb",
 "ambiguous": false,
+"list": "none",
+"name": "cron-cron",
+"why": "no rule matched"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
 "list": "exponential",
 "name": "cryptemail",
 "why": "files: ezinfo.php or extension.xml (Exponential extension)"
@@ -906,6 +913,13 @@
 "account": "se7enxweb",
 "ambiguous": false,
 "list": "platform",
+"name": "doctrine-cache-bundle",
+"why": "composer type: Symfony bundle"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "platform",
 "name": "doctrine-dbal-schema",
 "why": "composer type: Symfony bundle"
 },
@@ -915,6 +929,13 @@
 "list": "platform",
 "name": "doctrine-migrations",
 "why": "composer type: Symfony bundle"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "platform",
+"name": "doctrine-orm",
+"why": "fork of a Symfony-side library"
 },
 {
 "account": "se7enxweb",
@@ -4203,13 +4224,6 @@
 "account": "se7enxweb",
 "ambiguous": false,
 "list": "platform",
-"name": "FOSHttpCacheBundle",
-"why": "composer type: Symfony bundle"
-},
-{
-"account": "se7enxweb",
-"ambiguous": false,
-"list": "platform",
 "name": "FOSJsRoutingBundle",
 "why": "composer type: Symfony bundle"
 },
@@ -4219,6 +4233,13 @@
 "list": "none",
 "name": "freshping-telegram",
 "why": "no rule matched"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "platform",
+"name": "friendsofsymfony-http-cache-bundle",
+"why": "composer type: Symfony bundle"
 },
 {
 "account": "se7enxweb",
@@ -4982,6 +5003,13 @@
 "list": "exponential",
 "name": "less_css",
 "why": "files: ezinfo.php or extension.xml (Exponential extension)"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "platform",
+"name": "lexik-translation-bundle",
+"why": "composer type: Symfony bundle"
 },
 {
 "account": "se7enxweb",
@@ -7085,6 +7113,13 @@
 },
 {
 "account": "se7enxweb",
+"ambiguous": false,
+"list": "none",
+"name": "proxy-manager-lts",
+"why": "no rule matched"
+},
+{
+"account": "se7enxweb",
 "ambiguous": "weak",
 "list": "platform",
 "name": "psr-http-message-bridge",
@@ -7726,6 +7761,13 @@
 "list": "platform",
 "name": "symfony-cache",
 "why": "words: bundle, eZ Platform, Ibexa, Symfony"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "platform",
+"name": "symfony-cmf-routing",
+"why": "composer require: Ibexa, eZ Platform kernel, Netgen Platform bundles or Symfony framework"
 },
 {
 "account": "se7enxweb",
