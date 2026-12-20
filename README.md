@@ -816,7 +816,7 @@ Bundles that require Ibexa 5 packages (ibexa/* 5.x).
 
   Give every RichText field its own editor. A short "summary" field can offer bold, italic and link only, while the "body" field of the same content type keeps headings and lists, and neither of them takes tables or embeds.
 
-  Register Se7enxweb\ExpRichTextFieldToolbarBundle\ExpRichTextFieldToolbarBundle::class =) ('all' =) true) in config/bundles.php (Flex does it), then run bin/console assets:install public --symlink --relative and bin/console cache:clear. Details: doc/INSTALL.md.
+  Register Se7enxweb\ExpRichTextFieldToolbarBundle\ExpRichTextFieldToolbarBundle::class =&gt; ('all' =&gt; true) in config/bundles.php (Flex does it), then run bin/console assets:install public --symlink --relative and bin/console cache:clear. Details: doc/INSTALL.md.
 
   All formats, enforcement modes and an API example: doc/USAGE.md.
 
@@ -842,7 +842,7 @@ Bundles that require Ibexa 5 packages (ibexa/* 5.x).
 
   <details><summary>🤝 Official Community Project</summary>
 
-  SQLI eZToolbox is a bundle used in SQLI projects gathering some bundles like "SQLI Entities Manager", "SQLI Command Toolbox", some helpers and some Twig operators Compatible with eZPlatform/Ibexa )= 2.x.
+  SQLI eZToolbox is a bundle used in SQLI projects gathering some bundles like "SQLI Entities Manager", "SQLI Command Toolbox", some helpers and some Twig operators Compatible with eZPlatform/Ibexa &gt;= 2.x.
 
   eZToolbox follow the same major release number as Ibexa (eZPlatform for older versions), so please adapt the composer require command to match with your version of Ibexa.
 
@@ -1130,7 +1130,7 @@ Bundles for eZ Platform 3 and Ibexa 3 (ezsystems/ezplatform-kernel, ibexa/* 3.x)
 
   This bundle provides a way to manage content variables. Basically, those are placeholders you can use anywhere in your content (in any field types). And they will be replaced with actual values during the page rendering.
 
-  All the content variables are grouped in the collections. So first you would need to define those collections. To do so, open an eZ Platform admin interface and go to "Content ) Variables". And create a first content variables collection.
+  All the content variables are grouped in the collections. So first you would need to define those collections. To do so, open an eZ Platform admin interface and go to "Content &gt; Variables". And create a first content variables collection.
 
   Composer: `contextualcode/ezplatform-content-variables` · PHP ≥ 7.1 · License: GPL-2.0-only · PHP · Fork of `Novactive/ezplatform-content-variables`
 
@@ -1636,11 +1636,9 @@ Bundles for eZ Platform 1 (ezsystems/ezpublish-kernel 6.x).
 
   <details><summary>🤝 Official Community Project</summary>
 
-  adds support for comments for eZ Platoform and eZ Studio )= 1.7. This is an evolution from original extension eZComments available on legacy stack.
+  adds support for comments for eZ Platoform and eZ Studio &gt;= 1.7. This is an evolution from original extension eZComments available on legacy stack.
 
   Important note: the master of this repository is containing current development in order to work with newest eZ Platform / Studio version. If you are looking to run this bundle into Exponential 5.x, please switch to tag 1.x
-
-  Well version 1.0 should has been the stable version of 0.x (compatible with Exponential 5.x). So I prefer to skip a version number and start version 2.x compatible with eZ Platform / Studio
 
   Composer: `dspe/pvrezcommentbundle` · PHP ≥ 5.4 · License: MIT · JavaScript · Fork of `dspe/pvrEzCommentBundle`
 
@@ -3686,7 +3684,7 @@ Bundles by the Platform community: Novactive, Kaliop, Open Wide, CJW, Almavia CX
 
   The same filters for the legacy kernel (image.ini) are in the sibling extension se7enxweb/exp_image_filters.
 
-  What is missing: a cover scale (geometry/scale fits inside, so one side ends up short), an exact size without distortion or a fixed crop window, padding, a way to keep a focal point in view, AVIF file names, and anything that turns several variations into ...
+  This bundle adds a cover scale that fills the target size (scale_min), an exact size without distortion (fill, which keeps the focal point in view), padding (pad), AVIF and WebP file names, and variation sets that render as srcset/sizes or markup with the ...
 
   Composer: `se7enxweb/exp-image-variations-bundle` · PHP ≥ 7.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/exp-image-variations-bundle)
 
@@ -3726,7 +3724,7 @@ Bundles by the Platform community: Novactive, Kaliop, Open Wide, CJW, Almavia CX
 
   This is intended as a quick reference and showcase. For more complete info, see official documentation on
 
-  This cheatsheet is specifically Exponential's 5.3+ (and )= 2014.03) of Exponential Community and plateform versions.
+  This cheatsheet is specifically Exponential's 5.3+ (and &gt;= 2014.03) of Exponential Community and plateform versions.
 
   Fork of `dspe/ez5_cheatsheet`
 
@@ -3760,7 +3758,7 @@ Bundles by the Platform community: Novactive, Kaliop, Open Wide, CJW, Almavia CX
 
   Lets you define Twig global variables that will be available only in the current SiteAccess.
 
-  Simplifies calls to $this-)isGranted() from inside controllers and is_granted() from within templates when checking against Ibexa inner permission system (module/function/valueObject).
+  Simplifies calls to $this-&gt;isGranted() from inside controllers and is_granted() from within templates when checking against Ibexa inner permission system (module/function/valueObject).
 
   Composer: `se7enxweb/ez-core-extra-bundle` · License: MIT · PHP · Fork of `lolautruche/EzCoreExtraBundle` · [Packagist](https://packagist.org/packages/se7enxweb/ez-core-extra-bundle)
 
@@ -4184,7 +4182,7 @@ Bundles by the Platform community: Novactive, Kaliop, Open Wide, CJW, Almavia CX
 
   This bundle provides a simple command container:debug:listeners to allow to easyly debug listeners by provinding useful information about those defined in the app. It will fetch information about all the listeners tagged with .event_listener
 
-  If you are using this from Symfony (= 2.2, please update your composer.json file to use version=1.4.1 which is the current stable branch for Symfony 2.2.x
+  If you are using this from Symfony &lt;= 2.2, please update your composer.json file to use version=1.4.1 which is the current stable branch for Symfony 2.2.x
 
   If you are using this from Symfony 2.0.x, please update your deps file to use version=symfony2.0.x which is the current stable branch for Symfony 2.0.x
 
@@ -4716,7 +4714,7 @@ Symfony bundles and components, Doctrine, Twig, GraphQL, OpenAPI, Flysystem and 
 
   Use the bash installer for an automated installation, using the most preferable way for your system.
 
-  apk add --no-cache curl curl -1sLf ' ) /etc/apk/keys/ curl -1sLf  )) /etc/apk/repositories apk update
+  apk add --no-cache curl curl -1sLf ' &gt; /etc/apk/keys/ curl -1sLf  &gt;&gt; /etc/apk/repositories apk update
 
   Smarty · Fork of `platformsh/cli`
 
@@ -4874,9 +4872,9 @@ Symfony bundles and components, Doctrine, Twig, GraphQL, OpenAPI, Flysystem and 
 
   This is a PHP parser written in PHP. Its purpose is to simplify static code analysis and manipulation.
 
-  Documentation for version 5.x (current; for running on PHP )= 7.4; for parsing PHP 7.0 to PHP 8.4, with limited support for parsing PHP 5.x).
+  Documentation for version 5.x (current; for running on PHP &gt;= 7.4; for parsing PHP 7.0 to PHP 8.4, with limited support for parsing PHP 5.x).
 
-  Documentation for version 4.x (supported; for running on PHP )= 7.0; for parsing PHP 5.2 to PHP 8.3).
+  Documentation for version 4.x (supported; for running on PHP &gt;= 7.0; for parsing PHP 5.2 to PHP 8.3).
 
   Composer: `se7enxweb/php-parser` · PHP ≥ 7.4 · License: BSD-3-Clause · PHP · Fork of `nikic/PHP-Parser` · [Packagist](https://packagist.org/packages/se7enxweb/php-parser)
 
