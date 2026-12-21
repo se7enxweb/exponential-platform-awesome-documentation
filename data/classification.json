@@ -1627,6 +1627,13 @@
 "account": "se7enxweb",
 "ambiguous": false,
 "list": "platform",
+"name": "exponential-platform-drupal-bridge",
+"why": "name: Platform distribution, legacy bridge or Platform tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "platform",
 "name": "exponential-platform-dxp",
 "why": "name: Platform distribution, legacy bridge or Platform tool"
 },
@@ -1655,6 +1662,20 @@
 "account": "se7enxweb",
 "ambiguous": false,
 "list": "platform",
+"name": "exponential-platform-joomla-bridge",
+"why": "name: Platform distribution, legacy bridge or Platform tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "platform",
+"name": "exponential-platform-laravel-bridge",
+"why": "name: Platform distribution, legacy bridge or Platform tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "platform",
 "name": "exponential-platform-legacy",
 "why": "name: Platform distribution, legacy bridge or Platform tool"
 },
@@ -1676,6 +1697,55 @@
 "account": "se7enxweb",
 "ambiguous": false,
 "list": "platform",
+"name": "exponential-platform-multi-kernel-bundle",
+"why": "name: Platform distribution, legacy bridge or Platform tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "platform",
+"name": "exponential-platform-multi-kernel-profile-drupal",
+"why": "name: Platform distribution, legacy bridge or Platform tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "platform",
+"name": "exponential-platform-multi-kernel-profile-exponential",
+"why": "name: Platform distribution, legacy bridge or Platform tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "platform",
+"name": "exponential-platform-multi-kernel-profile-generic",
+"why": "name: Platform distribution, legacy bridge or Platform tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "platform",
+"name": "exponential-platform-multi-kernel-profile-joomla",
+"why": "name: Platform distribution, legacy bridge or Platform tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "platform",
+"name": "exponential-platform-multi-kernel-profile-laravel",
+"why": "name: Platform distribution, legacy bridge or Platform tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "platform",
+"name": "exponential-platform-multi-kernel-profile-wordpress",
+"why": "name: Platform distribution, legacy bridge or Platform tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "platform",
 "name": "exponential-platform-nexus",
 "why": "name: Platform distribution, legacy bridge or Platform tool"
 },
@@ -1691,6 +1761,13 @@
 "ambiguous": false,
 "list": "platform",
 "name": "exponential-platform-v4x-dxp-skeleton",
+"why": "name: Platform distribution, legacy bridge or Platform tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "platform",
+"name": "exponential-platform-wordpress-bridge",
 "why": "name: Platform distribution, legacy bridge or Platform tool"
 },
 {
