@@ -1501,6 +1501,13 @@
 "account": "se7enxweb",
 "ambiguous": false,
 "list": "exponential",
+"name": "expmcp",
+"why": "files: ezinfo.php or extension.xml (Exponential extension)"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "exponential",
 "name": "exponential",
 "why": "name: Exponential kernel, distribution, SDK or tool"
 },
@@ -1627,6 +1634,20 @@
 "account": "se7enxweb",
 "ambiguous": false,
 "list": "platform",
+"name": "exponential-platform-codeigniter-bridge",
+"why": "name: Platform distribution, legacy bridge or Platform tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "platform",
+"name": "exponential-platform-custom-tags-bundle",
+"why": "name: Platform distribution, legacy bridge or Platform tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "platform",
 "name": "exponential-platform-drupal-bridge",
 "why": "name: Platform distribution, legacy bridge or Platform tool"
 },
@@ -1704,6 +1725,13 @@
 "account": "se7enxweb",
 "ambiguous": false,
 "list": "platform",
+"name": "exponential-platform-multi-kernel-profile-codeigniter",
+"why": "name: Platform distribution, legacy bridge or Platform tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "platform",
 "name": "exponential-platform-multi-kernel-profile-drupal",
 "why": "name: Platform distribution, legacy bridge or Platform tool"
 },
@@ -1739,6 +1767,13 @@
 "account": "se7enxweb",
 "ambiguous": false,
 "list": "platform",
+"name": "exponential-platform-multi-kernel-profile-symfony-app",
+"why": "name: Platform distribution, legacy bridge or Platform tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "platform",
 "name": "exponential-platform-multi-kernel-profile-wordpress",
 "why": "name: Platform distribution, legacy bridge or Platform tool"
 },
@@ -1754,6 +1789,13 @@
 "ambiguous": false,
 "list": "platform",
 "name": "exponential-platform-nexus-starter",
+"why": "name: Platform distribution, legacy bridge or Platform tool"
+},
+{
+"account": "se7enxweb",
+"ambiguous": false,
+"list": "platform",
+"name": "exponential-platform-symfony-app-bridge",
 "why": "name: Platform distribution, legacy bridge or Platform tool"
 },
 {

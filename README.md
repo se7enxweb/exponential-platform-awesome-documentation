@@ -46,7 +46,7 @@ The Exponential Platform distributions (Legacy, Nexus, DXP) with their skeletons
 
   </details>
 
-- [cjw-exponential-platform-nexus](https://github.com/se7enxweb/cjw-exponential-platform-nexus) - CMS is Platform Legacy Netgen Media-Site + Layouts + PHP 8.5 + Composer vendor files included by default. Fork this distro of Exponential which supports a 7x Exponential Nexus v1.0.0.0.3 - Based Symfony 3.4 Kernel ...
+- [cjw-exponential-platform-nexus](https://github.com/se7enxweb/cjw-exponential-platform-nexus) - CMS is Platform Legacy + Media-Site + Layouts + PHP 8.6 + Composer vendor files included by default. Fork this distro of Exponential which supports a 7x Exponential Nexus v1.0.0.0.3 - Based Symfony 3.4 Kernel ...
 
   <details><summary>✅ Officially Supported</summary>
 
@@ -70,7 +70,7 @@ The Exponential Platform distributions (Legacy, Nexus, DXP) with their skeletons
 
   7x is the North American corporation driving The Continued General Use, Support, Development, Hosting, Design of Exponential Platform Enterprise Open Source Content Management System in 2026.
 
-  Composer: `se7enxweb/cjw-exponential-platform-nexus` · PHP ^7.1.3 or ^7.2 or ^7.4 or ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 or ^8.5 or ^8.6 · License: GPL-2.0-or-later · PHP
+  Composer: `se7enxweb/cjw-exponential-platform-nexus` · PHP ^8.3 or ^8.4 or ^8.5 or ^8.6 · License: GPL-2.0-or-later · PHP
 
   </details>
 
@@ -106,13 +106,41 @@ The Exponential Platform distributions (Legacy, Nexus, DXP) with their skeletons
 
   </details>
 
+- [exponential-platform-codeigniter-bridge](https://github.com/se7enxweb/exponential-platform-codeigniter-bridge) - CodeIgniter inside Exponential Platform: CodeIgniter 4 in-process through its own worker mode, reset after every request, or proxied with its own PHP-FPM pool.
+
+  <details><summary>⏳ Status pending</summary>
+
+  Full guides: migrating an existing site and new site installation (all pages: kernel guide folder, doc.exponential.earth).
+
+  Mode for CodeIgniter: in-process needs CodeIgniter 4.7 (worker mode); proxied on 2.5, 3.3 and 4.6.
+
+  Before you start (manual): back up the site's files and database; note its address (PHP-FPM socket or HTTP address) and its document root.
+
+  Composer: `se7enxweb/exponential-platform-codeigniter-bridge` · PHP ^8.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/exponential-platform-codeigniter-bridge)
+
+  </details>
+
+- [exponential-platform-custom-tags-bundle](https://github.com/se7enxweb/exponential-platform-custom-tags-bundle) - Exponential Platform custom tag library: ready-made rich text custom tags with typed attributes, nesting, aliases, translated labels and generated Online Editor configuration for DXP, Platform Legacy and Nexus v2 to ...
+
+  <details><summary>⏳ Status pending</summary>
+
+  Ready-made rich text custom tags for Exponential Platform (DXP, Legacy and Nexus): typed attributes, nesting rules, aliases, translated labels, an accessible Twig template per tag and the Online Editor configuration, all generated from one library.
+
+  Until the first release of this branch Packagist has only its development version (6.x-dev), so the constraint names it; from the release on, composer require se7enxweb/exponential-platform-custom-tags-bundle is enough.
+
+  Composer: `se7enxweb/exponential-platform-custom-tags-bundle` · PHP ^8.4 · License: GPL-2.0-or-later · Twig · [Packagist](https://packagist.org/packages/se7enxweb/exponential-platform-custom-tags-bundle)
+
+  </details>
+
 - [exponential-platform-drupal-bridge](https://github.com/se7enxweb/exponential-platform-drupal-bridge) - Drupal inside Exponential Platform: Drupal 11 and 12, in-process on DXP 5.x or proxied with its own PHP-FPM pool on every line from 2.5 to 6.x.
 
   <details><summary>⏳ Status pending</summary>
 
-  se7enxweb/exponential-platform-drupal-bridge adds Drupal 10, 11 and 12 to the Exponential Platform Multi-Kernel Bridge (MKB, se7enxweb/exponential-platform-multi-kernel-bundle).
+  Full guides: migrating an existing site and new site installation (all pages: kernel guide folder, doc.exponential.earth).
 
-  In-process (Kernel\DrupalKernel): Drupal starts its own native PHP session. Without isolation it writes into the platform's session and closes it (WP0).
+  Mode for Drupal: Drupal 11 in-process on 5.x inside the session switch, otherwise proxied; Drupal 12 needs PHP 8.5 and is proxied.
+
+  Before you start (manual): back up the site's files and database; note its address (PHP-FPM socket or HTTP address) and its document root.
 
   Composer: `se7enxweb/exponential-platform-drupal-bridge` · PHP ^8.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/exponential-platform-drupal-bridge)
 
@@ -176,7 +204,9 @@ The Exponential Platform distributions (Legacy, Nexus, DXP) with their skeletons
 
   Joomla 6 next to Exponential Platform on every line from DXP 2.5 to 6.x, proxied with its own PHP-FPM pool: SHA-256 verified release install, signed administrator sign-in plugin, CSRF conformance checks, Joomla CLI and scheduler through ...
 
-  se7enxweb/exponential-platform-joomla-bridge adds Joomla 5 and 6 to the Exponential Platform Multi-Kernel Bridge (MKB), proxy only.
+  Full guides: migrating an existing site and new site installation (all pages: kernel guide folder, doc.exponential.earth).
+
+  Before you start (manual): back up the site's files and database; note its address (PHP-FPM socket or HTTP address) and its document root.
 
   Composer: `se7enxweb/exponential-platform-joomla-bridge` · PHP ^8.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/exponential-platform-joomla-bridge)
 
@@ -186,11 +216,11 @@ The Exponential Platform distributions (Legacy, Nexus, DXP) with their skeletons
 
   <details><summary>⏳ Status pending</summary>
 
-  se7enxweb/exponential-platform-laravel-bridge adds Laravel 11, 12 and 13 to the Exponential Platform Multi-Kernel Bridge (MKB, se7enxweb/exponential-platform-multi-kernel-bundle).
+  Full guides: migrating an existing site and new site installation (all pages: kernel guide folder, doc.exponential.earth).
 
-  This package never requires Laravel (it is a dev dependency for the tests only).
+  Mode for Laravel: in-process where the laravel-shared-deps gate is on (5.x: Laravel 11 to 13, 6.x: Laravel 13), otherwise proxied.
 
-  In-process (Kernel\LaravelKernel): the application is created from its bootstrap/app.php on first use and every request runs inside the bundle's StateGuard.
+  Before you start (manual): back up the site's files and database; note its address (PHP-FPM socket or HTTP address) and its document root.
 
   Composer: `se7enxweb/exponential-platform-laravel-bridge` · PHP ^8.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/exponential-platform-laravel-bridge)
 
@@ -228,7 +258,7 @@ The Exponential Platform distributions (Legacy, Nexus, DXP) with their skeletons
 
   This is an independent, 7x + community-driven continuation of the platform. The Exponential Platform Legacy codebase is stewarded and evolved by 7x (se7enx.com) and the open-source community of developers and integrators who have relied on it for decades.
 
-  Composer: `se7enxweb/exponential-platform-legacy` · PHP ≥ 8.3 · License: (GPL-2.0-or-later or proprietary) · PHP
+  Composer: `se7enxweb/exponential-platform-legacy` · PHP ≥ 8.4 · License: (GPL-2.0-or-later or proprietary) · PHP
 
   </details>
 
@@ -238,9 +268,25 @@ The Exponential Platform distributions (Legacy, Nexus, DXP) with their skeletons
 
   Run WordPress, Laravel, Drupal, Joomla, Plone and any PHP, Python or Ruby app inside one Exponential Platform project (DXP 2.5 to 6.x): in-process or proxied, one router with legacy fallback, signed single sign-on, cookie isolation, one cache purge for every ...
 
-  config/packages/exponential_multi_kernel.yaml is the source of truth; the commands edit it. Secrets are references only (%env(...)% or expSecrets), never literals.
+  Full guides: migrating an existing site and new site installation (all pages: kernel guide folder, doc.exponential.earth).
+
+  Rollback: bin/console exponential:kernel:remove --yes (registration only). Stage A1 is a supported end state.
 
   Composer: `se7enxweb/exponential-platform-multi-kernel-bundle` · PHP ^8.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/exponential-platform-multi-kernel-bundle)
+
+  </details>
+
+- [exponential-platform-multi-kernel-profile-codeigniter](https://github.com/se7enxweb/exponential-platform-multi-kernel-profile-codeigniter) - Versioned CodeIgniter profile for the Exponential Platform Multi-Kernel bundle: supported CodeIgniter 4 releases, in-process and proxy transport, conformance probes and latency budgets, checked weekly against new ...
+
+  <details><summary>⏳ Status pending</summary>
+
+  Versioned CodeIgniter profile for the Exponential Platform Multi-Kernel bundle: supported CodeIgniter 4 releases, in-process and proxy transport, conformance probes and latency budgets, checked weekly against new upstream releases.
+
+  Full guides: migrating an existing site and new site installation (all pages: kernel guide folder, doc.exponential.earth).
+
+  Mode for CodeIgniter: in-process needs CodeIgniter 4.7 (worker mode); proxied on 2.5, 3.3 and 4.6.
+
+  Composer: `se7enxweb/exponential-platform-multi-kernel-profile-codeigniter` · PHP ≥ 7.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/exponential-platform-multi-kernel-profile-codeigniter)
 
   </details>
 
@@ -248,11 +294,11 @@ The Exponential Platform distributions (Legacy, Nexus, DXP) with their skeletons
 
   <details><summary>⏳ Status pending</summary>
 
-  The package type is exponential-mkb-profile; the bundle finds installed profiles through Composer's installed.json. Nothing here depends on the upstream itself.
+  Full guides: migrating an existing site and new site installation (all pages: kernel guide folder, doc.exponential.earth).
 
-  Usually not needed by hand: the drupal bridge requires it, so requiring the bridge installs it. It is on Packagist as 1.x-dev.
+  Mode for Drupal: Drupal 11 in-process on 5.x inside the session switch, otherwise proxied; Drupal 12 needs PHP 8.5 and is proxied.
 
-  Schema 1 is the only schema; a profile written for it keeps validating. New optional keys (conformance.missing_path) do not change the schema version.
+  Before you start (manual): back up the site's files and database; note its address (PHP-FPM socket or HTTP address) and its document root.
 
   Composer: `se7enxweb/exponential-platform-multi-kernel-profile-drupal` · PHP ≥ 7.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/exponential-platform-multi-kernel-profile-drupal)
 
@@ -264,7 +310,9 @@ The Exponential Platform distributions (Legacy, Nexus, DXP) with their skeletons
 
   Profile for Exponential installations as targets of the Exponential Platform Multi-Kernel bundle: run an Exponential 6 site or another platform line behind a newer platform, with signed identity, namespaced cache tags, one purge and conformance checks, from ...
 
-  The package type is exponential-mkb-profile; the bundle finds installed profiles through Composer's installed.json. Nothing here depends on the upstream itself.
+  Full guides: migrating an existing site and new site installation (all pages: kernel guide folder, doc.exponential.earth).
+
+  Mode for older Exponential or Exponential Platform: proxy only; set prefix_cookies: true on the instance (both sides use eZSESSID).
 
   Composer: `se7enxweb/exponential-platform-multi-kernel-profile-exponential` · PHP ≥ 7.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/exponential-platform-multi-kernel-profile-exponential)
 
@@ -276,9 +324,9 @@ The Exponential Platform distributions (Legacy, Nexus, DXP) with their skeletons
 
   Generic profiles for the Exponential Platform Multi-Kernel bundle: bring any PHP app, Python WSGI or ASGI app, Ruby Rack app or Plone site behind Exponential Platform through its proxy path, with routing, signed identity, cache tags and conformance checks.
 
-  The package type is exponential-mkb-profile; the bundle finds installed profiles through Composer's installed.json. Nothing here depends on the upstream itself.
+  Full guides: migrating an existing site and new site installation (all pages: kernel guide folder, doc.exponential.earth).
 
-  Usually not needed by hand: the generic profile has no bridge: exponential:kernel:add generic uses it directly. It is on Packagist as 1.x-dev.
+  Mode for generic HTTP, Python (WSGI, ASGI), Ruby (Rack) or Plone: proxy only.
 
   Composer: `se7enxweb/exponential-platform-multi-kernel-profile-generic` · PHP ≥ 7.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/exponential-platform-multi-kernel-profile-generic)
 
@@ -288,11 +336,11 @@ The Exponential Platform distributions (Legacy, Nexus, DXP) with their skeletons
 
   <details><summary>⏳ Status pending</summary>
 
-  The package type is exponential-mkb-profile; the bundle finds installed profiles through Composer's installed.json. Nothing here depends on the upstream itself.
+  Full guides: migrating an existing site and new site installation (all pages: kernel guide folder, doc.exponential.earth).
 
-  Usually not needed by hand: the joomla bridge requires it, so requiring the bridge installs it. It is on Packagist as 1.x-dev.
+  Before you start (manual): back up the site's files and database; note its address (PHP-FPM socket or HTTP address) and its document root.
 
-  Schema 1 is the only schema; a profile written for it keeps validating. New optional keys (conformance.missing_path) do not change the schema version.
+  Rollback: bin/console exponential:kernel:remove news --yes (registration only; files, tables and pool stay), then point DNS back (manual). Stage A1 is a supported end state.
 
   Composer: `se7enxweb/exponential-platform-multi-kernel-profile-joomla` · PHP ≥ 7.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/exponential-platform-multi-kernel-profile-joomla)
 
@@ -304,11 +352,25 @@ The Exponential Platform distributions (Legacy, Nexus, DXP) with their skeletons
 
   Versioned Laravel profile for the Exponential Platform Multi-Kernel bundle: supported Laravel versions, in-process and proxy transport, conformance probes and latency budgets, checked weekly against new upstream releases.
 
-  The package type is exponential-mkb-profile; the bundle finds installed profiles through Composer's installed.json. Nothing here depends on the upstream itself.
+  Full guides: migrating an existing site and new site installation (all pages: kernel guide folder, doc.exponential.earth).
 
-  Usually not needed by hand: the laravel bridge requires it, so requiring the bridge installs it. It is on Packagist as 1.x-dev.
+  Mode for Laravel: in-process where the laravel-shared-deps gate is on (5.x: Laravel 11 to 13, 6.x: Laravel 13), otherwise proxied.
 
   Composer: `se7enxweb/exponential-platform-multi-kernel-profile-laravel` · PHP ≥ 7.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/exponential-platform-multi-kernel-profile-laravel)
+
+  </details>
+
+- [exponential-platform-multi-kernel-profile-symfony-app](https://github.com/se7enxweb/exponential-platform-multi-kernel-profile-symfony-app) - Versioned Symfony app profile for the Exponential Platform Multi-Kernel bundle: supported Symfony 6.4, 7 and 8 applications, in-process and proxy transport, conformance probes and latency budgets, checked weekly against ...
+
+  <details><summary>⏳ Status pending</summary>
+
+  Versioned Symfony app profile for the Exponential Platform Multi-Kernel bundle: supported Symfony 6.4, 7 and 8 applications, in-process and proxy transport, conformance probes and latency budgets, checked weekly against new upstream releases.
+
+  Full guides: migrating an existing site and new site installation (all pages: kernel guide folder, doc.exponential.earth).
+
+  Mode for Symfony app: in-process where the symfony-app-bundles gate is on (5.x: Symfony 7 apps, 6.x: Symfony 8 apps), otherwise proxied.
+
+  Composer: `se7enxweb/exponential-platform-multi-kernel-profile-symfony-app` · PHP ≥ 7.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/exponential-platform-multi-kernel-profile-symfony-app)
 
   </details>
 
@@ -318,9 +380,9 @@ The Exponential Platform distributions (Legacy, Nexus, DXP) with their skeletons
 
   Versioned WordPress profile for the Exponential Platform Multi-Kernel bundle: supported, deprecated and removed WordPress versions, transport, conformance probes and budgets, checked weekly against new upstream releases.
 
-  The package type is exponential-mkb-profile; the bundle finds installed profiles through Composer's installed.json. Nothing here depends on the upstream itself.
+  Full guides: migrating an existing site and new site installation (all pages: kernel guide folder, doc.exponential.earth).
 
-  Usually not needed by hand: the WordPress bridge requires it, so requiring the bridge installs it. It is on Packagist as 1.x-dev.
+  Mode for WordPress: in-process on every line on MySQL/MariaDB; proxied on another database, for a second instance and under persistent workers.
 
   Composer: `se7enxweb/exponential-platform-multi-kernel-profile-wordpress` · PHP ≥ 7.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/exponential-platform-multi-kernel-profile-wordpress)
 
@@ -354,6 +416,20 @@ The Exponential Platform distributions (Legacy, Nexus, DXP) with their skeletons
 
   </details>
 
+- [exponential-platform-symfony-app-bridge](https://github.com/se7enxweb/exponential-platform-symfony-app-bridge) - Symfony applications inside Exponential Platform: Symfony 6.4, 7 and 8 apps in-process next to the platform (shared Symfony, own kernel and container) or proxied with their own PHP-FPM pool.
+
+  <details><summary>⏳ Status pending</summary>
+
+  Full guides: migrating an existing site and new site installation (all pages: kernel guide folder, doc.exponential.earth).
+
+  Mode for Symfony app: in-process where the symfony-app-bundles gate is on (5.x: Symfony 7 apps, 6.x: Symfony 8 apps), otherwise proxied.
+
+  Before you start (manual): back up the site's files and database; note its address (PHP-FPM socket or HTTP address) and its document root.
+
+  Composer: `se7enxweb/exponential-platform-symfony-app-bridge` · PHP ^8.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/exponential-platform-symfony-app-bridge)
+
+  </details>
+
 - [exponential-platform-v4x-dxp-skeleton](https://github.com/se7enxweb/exponential-platform-v4x-dxp-skeleton) - 7x Exponential Platform v4.6.x DXP (Skeleton; v4; Maintained by 7x; Provides Ibexa DXP OSS v4.6.x) Ready for installation, general use and web development projects -.
 
   <details><summary>✅ Officially Supported</summary>
@@ -374,7 +450,9 @@ The Exponential Platform distributions (Legacy, Nexus, DXP) with their skeletons
 
   WordPress inside Exponential Platform: in-process on every line from DXP 2.5 to 6.x, or proxied. WordPress 6 and 7, signed sign-in from the platform, shared menus and search, wp-cli through exponential:kernel:run, cron through the platform, plugin installs ...
 
-  se7enxweb/exponential-platform-wordpress-bridge adds WordPress 6.x and 7.x to the Exponential Platform Multi-Kernel Bridge (MKB, se7enxweb/exponential-platform-multi-kernel-bundle).
+  Full guides: migrating an existing site and new site installation (all pages: kernel guide folder, doc.exponential.earth).
+
+  Mode for WordPress: in-process on every line on MySQL/MariaDB; proxied on another database, for a second instance and under persistent workers.
 
   Composer: `se7enxweb/exponential-platform-wordpress-bridge` · PHP ^8.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/exponential-platform-wordpress-bridge)
 
@@ -704,7 +782,7 @@ Netgen Layouts for the Platform: the layout engine, its UI, the content browser,
 
   </details>
 
-- [content-browser-ibexa](https://github.com/se7enxweb/content-browser-ibexa) - Netgen Content Browser & Ibexa DXP integration.
+- [content-browser-ibexa](https://github.com/se7enxweb/content-browser-ibexa) - 7x Exponential Platform Content Browser integration.
 
   <details><summary>🤝 Official Community Project</summary>
 
@@ -808,7 +886,7 @@ Netgen Layouts for the Platform: the layout engine, its UI, the content browser,
 
   <details><summary>🤝 Official Community Project</summary>
 
-  This bundle provides Netgen Layouts query that makes it possible to add items to block via relation list field type available in any content in Ibexa CMS CMS.
+  This bundle provides Exponential Platform Layouts query that makes it possible to add items to block via relation list field type available in any content in Ibexa CMS CMS.
 
   Due to how prepending configuration of other bundles works in Symfony, to make this query type display after the existing Ibexa CMS query type, you need to add the bundle BEFORE NetgenLayoutsIbexaBundle in the list of activated bundles.
 
@@ -2468,7 +2546,7 @@ Bundles by Netgen: site API, information collection, remote media, enhanced sele
 
   </details>
 
-- [ibexa-search-extra](https://github.com/se7enxweb/ibexa-search-extra) - Netgen's extra search bits for Ibexa CMS.
+- [ibexa-search-extra](https://github.com/se7enxweb/ibexa-search-extra) - 7x's extra search bits for Exponential Platform / Ibexa CMS.
 
   <details><summary>🤝 Official Community Project</summary>
 
@@ -2484,7 +2562,7 @@ Bundles by Netgen: site API, information collection, remote media, enhanced sele
 
   </details>
 
-- [ibexa-site-api](https://github.com/se7enxweb/ibexa-site-api) - Site building productivity layer for the Ibexa CMS.
+- [ibexa-site-api](https://github.com/se7enxweb/ibexa-site-api) - Site building productivity layer for the Exponential Platform / Ibexa CMS.
 
   <details><summary>🤝 Official Community Project</summary>
 
@@ -3392,11 +3470,9 @@ Bundles and components by Ibexa and eZ Systems: the admin UI, REST, GraphQL, ric
 
   OAuth2ServerBundle is a Symfony bundle integrating the oauth2-server library into Symfony applications.
 
-  Replacement of trikoder/oauth2-bundle made in coordination with trikoder and Symfony core team members in order to improve its maintenance, keep it in sync with Symfony developments and reduce the friction that vendor-overdiversification causes to end users.
+  This is the 7x edition, se7enxweb/oauth2-server-bundle, maintained for Exponential Platform: the bundle of thephpleague (MIT) with OpenID Connect 1.0 added (ID tokens, discovery, JWKS with key rotation, userinfo, end session, token revocation).
 
-  The docs can be found in the docs/ directory of this repository.
-
-  Composer: `ibexa/oauth2-server-bundle` · PHP ^8.1 · License: MIT · PHP · Fork of `ibexa/oauth2-server-bundle`
+  Composer: `se7enxweb/oauth2-server-bundle` · PHP ^8.2 · License: MIT · PHP · Fork of `ibexa/oauth2-server-bundle`
 
   </details>
 
@@ -3546,7 +3622,7 @@ Bundles and components by Ibexa and eZ Systems: the admin UI, REST, GraphQL, ric
 
   </details>
 
-- [twig-components](https://github.com/se7enxweb/twig-components) - Ibexa Twig Components is bundle that enables dynamic component registration and rendering in Ibexa applications.
+- [twig-components](https://github.com/se7enxweb/twig-components) - Exponential Platform / Ibexa Twig Components is a bundle that enables dynamic component registration and rendering in Exponential Platform / Ibexa applications.
 
   <details><summary>✅ Officially Supported</summary>
 
@@ -5240,7 +5316,7 @@ Symfony bundles and components, Doctrine, Twig, GraphQL, OpenAPI, Flysystem and 
 
   </details>
 
-- [synergy](https://github.com/se7enxweb/synergy) - 7x Synergy is the PHP Framework maintained by 7x to continue the tradition of excellence. Drop-in for symfony/symfony (same Symfony\ namespaces); Maintained lines 3.4, 5.4, 6.4, 7.4, 8.x.
+- [synergy](https://github.com/se7enxweb/synergy) - 7x Synergy is the PHP Framework maintained by 7x to continue the tradition of excellence. Drop-in for symfony/symfony (same Symfony\ namespaces); Maintained lines for PHP 7.4 - 8.7 in versions 3.4, 5.4, 6.4, 7.4, 8.x.
 
   <details><summary>✅ Officially Supported</summary>
 
