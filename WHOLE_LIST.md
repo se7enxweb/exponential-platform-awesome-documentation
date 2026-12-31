@@ -1,6 +1,6 @@
 # Whole list of Exponential Platform repositories
 
-Every public, non-archived Exponential Platform, Ibexa, eZ Platform, Netgen and Symfony-side repository of every GitHub account of 7x and the Exponential project. One outline per account: grouped by category, then alphabetical, one line per repository. No pagination: use your browser's find (Ctrl+F) to jump to a name. Built 2026-12-28 by `scripts/build.py`; 919 repositories in 8 accounts.
+Every public, non-archived Exponential Platform, Ibexa, eZ Platform, Netgen and Symfony-side repository of every GitHub account of 7x and the Exponential project. One outline per account: grouped by category, then alphabetical, one line per repository. No pagination: use your browser's find (Ctrl+F) to jump to a name. Built 2026-12-31 by `scripts/build.py`; 920 repositories in 8 accounts.
 
 The curated list with summaries and status is the [README](README.md). Exponential (kernel line) repositories are in the [Awesome Exponential whole list](https://github.com/se7enxweb/exponential-extensions-awesome-documentation/blob/main/WHOLE_LIST.md).
 
@@ -8,7 +8,7 @@ The curated list with summaries and status is the [README](README.md).
 
 ## Accounts
 
-- [se7enxweb](whole-list/se7enxweb.md) - The home of 7x and Exponential: the kernel, Exponential Layouts, Velocity, the SDKs, every maintained extension and the forks 7x keeps alive. 452 repositories in this list.
+- [se7enxweb](whole-list/se7enxweb.md) - The home of 7x and Exponential: the kernel, Exponential Layouts, Velocity, the SDKs, every maintained extension and the forks 7x keeps alive. 453 repositories in this list.
 - [ezpublishlegacyprojects](whole-list/ezpublishlegacyprojects.md) - Archive of the Exponential projects forge (projects.exponential.earth): community extensions and projects kept since the early days. 0 repositories in this list.
 - [ezpublishlegacy](whole-list/ezpublishlegacy.md) - Archive of Exponential legacy extensions and libraries kept by 7x. 141 repositories in this list.
 - [brookinsconsulting](whole-list/brookinsconsulting.md) - Brookins Consulting, the company 7x grew out of: extensions, tools and solutions from many years of Exponential work. 103 repositories in this list.
@@ -19,20 +19,20 @@ The curated list with summaries and status is the [README](README.md).
 
 ## Outline
 
-- **se7enxweb** (452)
+- **se7enxweb** (453)
   - [Distributions and kernels](whole-list/se7enxweb.md#distributions-and-kernels) (47)
   - [Legacy bridge](whole-list/se7enxweb.md#legacy-bridge) (9)
   - [Layouts and content browser](whole-list/se7enxweb.md#layouts-and-content-browser) (24)
   - [Ibexa 5](whole-list/se7enxweb.md#ibexa-5) (7)
   - [Ibexa 4](whole-list/se7enxweb.md#ibexa-4) (17)
-  - [Ibexa 3 and eZ Platform 3](whole-list/se7enxweb.md#ibexa-3-and-ez-platform-3) (19)
+  - [Ibexa 3 and eZ Platform 3](whole-list/se7enxweb.md#ibexa-3-and-ez-platform-3) (17)
   - [eZ Platform 2](whole-list/se7enxweb.md#ez-platform-2) (25)
   - [eZ Platform 1](whole-list/se7enxweb.md#ez-platform-1) (8)
   - [Platform 5 (Symfony kernel 5.x)](whole-list/se7enxweb.md#platform-5-symfony-kernel-5x) (7)
-  - [Documentation](whole-list/se7enxweb.md#documentation) (12)
+  - [Documentation](whole-list/se7enxweb.md#documentation) (13)
   - [Tooling and development](whole-list/se7enxweb.md#tooling-and-development) (27)
   - [Netgen bundles](whole-list/se7enxweb.md#netgen-bundles) (41)
-  - [Ibexa and eZ Systems bundles](whole-list/se7enxweb.md#ibexa-and-ez-systems-bundles) (70)
+  - [Ibexa and eZ Systems bundles](whole-list/se7enxweb.md#ibexa-and-ez-systems-bundles) (72)
   - [Community bundles](whole-list/se7enxweb.md#community-bundles) (104)
   - [Symfony-side libraries](whole-list/se7enxweb.md#symfony-side-libraries) (35)
 - **ezpublishlegacyprojects** (0)

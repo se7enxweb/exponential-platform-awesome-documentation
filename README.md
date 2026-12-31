@@ -4,7 +4,7 @@
 
 Looking for Exponential (the kernel, its extensions, designs and site packages)? See [Awesome Exponential](https://github.com/se7enxweb/exponential-extensions-awesome-documentation).
 
-Exponential Platform is the Symfony-based line of Exponential, maintained by 7x next to Exponential 6. This list is built from the public metadata of each repository by a script in this repository and rebuilt every week. Bundles are grouped by the Platform line their composer.json requires. Every entry shows its official status; open an entry to read its summary.
+Exponential Platform is the Symfony-based line of Exponential, maintained by 7x next to Exponential 6. This list is built from the public metadata of each repository by a script in this repository and rebuilt every week. Bundles are grouped by the Platform line their composer.json requires. Every entry shows its official status; open an entry to read its summary. A Platform bundle carries the GitHub topic [`exponential-platform-bundle`](https://github.com/topics/exponential-platform-bundle); an extension for the Exponential kernel carries `exponential-extension`.
 
 ## Contents
 
@@ -126,8 +126,6 @@ The Exponential Platform distributions (Legacy, Nexus, DXP) with their skeletons
 
   Ready-made rich text custom tags for Exponential Platform (DXP, Legacy and Nexus): typed attributes, nesting rules, aliases, translated labels, an accessible Twig template per tag and the Online Editor configuration, all generated from one library.
 
-  Until the first release of this branch Packagist has only its development version (6.x-dev), so the constraint names it; from the release on, composer require se7enxweb/exponential-platform-custom-tags-bundle is enough.
-
   Composer: `se7enxweb/exponential-platform-custom-tags-bundle` · PHP ^8.4 · License: GPL-2.0-or-later · Twig · [Packagist](https://packagist.org/packages/se7enxweb/exponential-platform-custom-tags-bundle)
 
   </details>
@@ -158,7 +156,7 @@ The Exponential Platform distributions (Legacy, Nexus, DXP) with their skeletons
 
   The metapackage requires the 6.x line of every one of these packages directly, so each upstream name resolves to its se7enxweb package.
 
-  Composer: `se7enxweb/exponential-platform-dxp` · PHP ^8.4 or ^8.5 or ^8.6 or ^8.7 · License: (GPL-2.0-or-later or proprietary) · [Packagist](https://packagist.org/packages/se7enxweb/exponential-platform-dxp)
+  Composer: `se7enxweb/exponential-platform-dxp` · PHP ^8.4 or ^8.5 or ^8.6 or ^8.7 · License: GPL-2.0-or-later · [Packagist](https://packagist.org/packages/se7enxweb/exponential-platform-dxp)
 
   </details>
 
@@ -182,7 +180,7 @@ The Exponential Platform distributions (Legacy, Nexus, DXP) with their skeletons
 
   This is an independent, 7x + community-driven continuation of the platform. The Exponential Platform DXP codebase is stewarded and evolved by 7x (se7enx.com) and the open-source community of developers and integrators who have relied on it for decades.
 
-  Composer: `se7enxweb/exponential-platform-dxp-skeleton` · PHP ^8.4.1 or ^8.5 or ^8.6 or ^8.7 · License: (GPL-2.0-or-later or proprietary) · PHP · [Packagist](https://packagist.org/packages/se7enxweb/exponential-platform-dxp-skeleton)
+  Composer: `se7enxweb/exponential-platform-dxp-skeleton` · PHP ^8.4.1 or ^8.5 or ^8.6 or ^8.7 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/exponential-platform-dxp-skeleton)
 
   </details>
 
@@ -194,7 +192,7 @@ The Exponential Platform distributions (Legacy, Nexus, DXP) with their skeletons
 
   Release 2.0.0.0 is built with composer create-project from se7enxweb/exponential-platform-dxp-skeleton 3.0.0.0 on se7enxweb/exponential-platform-dxp v6.0.0.1 (Exponential Platform DXP v3.0: the se7enxweb 6.0.0.x packages on 7x Synergy 8.2), installed on PHP ...
 
-  PHP ^8.4.1 or ^8.5 or ^8.6 or ^8.7 · License: proprietary · JavaScript
+  PHP ^8.4.1 or ^8.5 or ^8.6 or ^8.7 · License: GPL-2.0-or-later · JavaScript
 
   </details>
 
@@ -232,11 +230,11 @@ The Exponential Platform distributions (Legacy, Nexus, DXP) with their skeletons
 
   Content written by either kernel is read by the other. Exponential Platform Layouts is installed by default, and 7x Synergy 8 provides Symfony 8. Supported PHP versions are 8.4 to 8.7.
 
-  The 6.x branch is the 6.0 line. Its first release, 6.0.0.0, is in preparation and is tagged once it is approved; until then install the branch head (6.x-dev).
+  The 6.x branch is the 6.0 line. Its releases are tagged v6.0.0.x; ~6.0.0.0 installs the newest one.
 
   This repository holds every line of Exponential Platform Legacy. Each line is a branch; give the version when you create a project, so Composer takes the line you mean.
 
-  Composer: `se7enxweb/exponential-platform-legacy` · PHP ≥ 8.4 · License: (GPL-2.0-or-later or proprietary) · PHP · Fork of `emodric/ezplatform-legacy` · [Packagist](https://packagist.org/packages/se7enxweb/exponential-platform-legacy)
+  Composer: `se7enxweb/exponential-platform-legacy` · PHP ≥ 8.4 · License: GPL-2.0-or-later · PHP · Fork of `emodric/ezplatform-legacy` · [Packagist](https://packagist.org/packages/se7enxweb/exponential-platform-legacy)
 
   </details>
 
@@ -258,7 +256,7 @@ The Exponential Platform distributions (Legacy, Nexus, DXP) with their skeletons
 
   This is an independent, 7x + community-driven continuation of the platform. The Exponential Platform Legacy codebase is stewarded and evolved by 7x (se7enx.com) and the open-source community of developers and integrators who have relied on it for decades.
 
-  Composer: `se7enxweb/exponential-platform-legacy` · PHP ≥ 8.4 · License: (GPL-2.0-or-later or proprietary) · PHP
+  Composer: `se7enxweb/exponential-platform-legacy` · PHP ≥ 8.4 · License: GPL-2.0-or-later · PHP
 
   </details>
 
@@ -394,7 +392,7 @@ The Exponential Platform distributions (Legacy, Nexus, DXP) with their skeletons
 
   Content written by either kernel is read by the other. 7x Synergy 8 provides Symfony 8. Supported PHP versions are 8.4 to 8.7.
 
-  The 6.x branch is the Nexus 6 line. Its first release, 6.0.0.0, is in preparation and is tagged once it is approved. Nexus 6 is the release number of this skeleton; Exponential Platform Layouts keeps its own numbering (2.0).
+  The 6.x branch is the Nexus 6 line; its releases are tagged v6.0.0.x. Nexus 6 is the release number of this skeleton; Exponential Platform Layouts keeps its own numbering (2.0).
 
   Moving a site from one line to the next is described in chapter 11 of the book.
 
@@ -440,7 +438,7 @@ The Exponential Platform distributions (Legacy, Nexus, DXP) with their skeletons
 
   Maintained line: Exponential Platform DXP 4.6 (Platform v4 OSS) on 7x Synergy 5.4 (Symfony 5.4 LTS) with PHP 7.4 to 8.7 (tested to 8.6). The skeleton requires se7enxweb/synergy ~5.4.61, which replaces the symfony/ packages.
 
-  Composer: `se7enxweb/exponential-platform-v4x-dxp-skeleton` · PHP ^7.4 or ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 or ^8.5 or ^8.6 or ^8.7 · License: (GPL-2.0-or-later or proprietary) · [Packagist](https://packagist.org/packages/se7enxweb/exponential-platform-v4x-dxp-skeleton)
+  Composer: `se7enxweb/exponential-platform-v4x-dxp-skeleton` · PHP ^7.4 or ^8.0 or ^8.1 or ^8.2 or ^8.3 or ^8.4 or ^8.5 or ^8.6 or ^8.7 · License: GPL-2.0-or-later · [Packagist](https://packagist.org/packages/se7enxweb/exponential-platform-v4x-dxp-skeleton)
 
   </details>
 
@@ -806,9 +804,7 @@ Netgen Layouts for the Platform: the layout engine, its UI, the content browser,
 
   This repository is the core/kernel of Exponential Platform Layouts. It is not to be installed as a standalone package. Instead, read the installation instructions on how to install the complete Exponential Platform Layouts to your Symfony based app.
 
-  If you intend to develop Exponential Platform Layouts, fix a bug, send a pull request and so on, please read the following sections on how to run various test suites.
-
-  Running tests requires that you have complete vendors installed, so run composer install before running the tests.
+  On a site which shares its database with Exponential, the layouts, blocks, collections and mappings made in Exponential Layouts are read directly from its own tables (explayouts).
 
   Composer: `se7enxweb/layouts-core` · PHP ^8.4 · License: MIT · PHP · Fork of `netgen-layouts/layouts-core` · [Packagist](https://packagist.org/packages/se7enxweb/layouts-core)
 
@@ -872,11 +868,17 @@ Netgen Layouts for the Platform: the layout engine, its UI, the content browser,
 
   </details>
 
-- [layouts-ibexa](https://github.com/se7enxweb/layouts-ibexa) - Exponential Platform Layouts & Ibexa DXP integration.
+- [layouts-ibexa](https://github.com/se7enxweb/layouts-ibexa) - Exponential Platform Layouts & Exponential Platform DXP integration.
 
   <details><summary>🤝 Official Community Project</summary>
 
   Symfony Flex will automatically enable the bundle and import the routes.
+
+  If the content of the site is in MongoDB, Exponential Platform Layouts keeps its layouts there too. Nothing has to be configured: the address of the database decides.
+
+  On MongoDB there are only the layouts of Exponential Layouts. The layouts, blocks, lists and mappings are in the collections explayouts, which Exponential Layouts uses as well.
+
+  A site which needs one of these has to keep its database in SQL. Layouts in the tables nglayouts of an SQL database are not moved to MongoDB.
 
   Composer: `se7enxweb/layouts-ibexa` · PHP ^8.4 · License: GPL-2.0-only · PHP · Fork of `netgen-layouts/layouts-ibexa`
 
@@ -1090,7 +1092,7 @@ Bundles that require Ibexa 5 packages (ibexa/* 5.x).
 
   This is a metapackage for Symfony Flex-based Ibexa Open Source installation.
 
-  Composer: `se7enxweb/oss` · PHP ≥ 8.3 · License: (GPL-2.0-or-later or proprietary) · Fork of `ibexa/oss` · [Packagist](https://packagist.org/packages/se7enxweb/oss)
+  Composer: `se7enxweb/oss` · PHP ≥ 8.3 · License: GPL-2.0-or-later · Fork of `ibexa/oss` · [Packagist](https://packagist.org/packages/se7enxweb/oss)
 
   </details>
 
@@ -1304,15 +1306,7 @@ Bundles for eZ Platform 3 and Ibexa 3 (ezsystems/ezplatform-kernel, ibexa/* 3.x)
 
   This package is part of Ibexa DXP. To use this package, install Ibexa DXP.
 
-  Composer: `se7enxweb/admin-ui` · PHP ≥ 8.4 · License: (GPL-2.0-only or proprietary) · PHP · Fork of `ibexa/admin-ui`
-
-  </details>
-
-- [core](https://github.com/se7enxweb/core) - Exponential Platform DXP (Core v4/v5/v6).
-
-  <details><summary>✅ Officially Supported</summary>
-
-  Composer: `se7enxweb/exponential-platform-dxp-core` · PHP ≥ 8.4 · License: (GPL-2.0-only or proprietary) · PHP · Fork of `ibexa/core` · [Packagist](https://packagist.org/packages/se7enxweb/exponential-platform-dxp-core)
+  Composer: `se7enxweb/admin-ui` · PHP ≥ 8.4 · License: GPL-2.0-or-later · PHP · Fork of `ibexa/admin-ui`
 
   </details>
 
@@ -1462,19 +1456,11 @@ Bundles for eZ Platform 3 and Ibexa 3 (ezsystems/ezplatform-kernel, ibexa/* 3.x)
 
   </details>
 
-- [test-core](https://github.com/se7enxweb/test-core) - This package is considered both internal and experimental, and may change without notice.
-
-  <details><summary>✅ Officially Supported</summary>
-
-  Composer: `se7enxweb/test-core` · PHP ≥ 8.5 · License: (GPL-2.0-only or proprietary) · PHP · Fork of `ibexa/test-core`
-
-  </details>
-
 - [translations](https://github.com/se7enxweb/translations) - Repository of the translations project.
 
   <details><summary>✅ Officially Supported</summary>
 
-  Composer: `se7enxweb/translations` · PHP ≥ 8.4 · License: (GPL-2.0-only or proprietary) · PHP · Fork of `ibexa/translations`
+  Composer: `se7enxweb/translations` · PHP ≥ 8.4 · License: GPL-2.0-or-later · PHP · Fork of `ibexa/translations`
 
   </details>
 
@@ -1482,7 +1468,7 @@ Bundles for eZ Platform 3 and Ibexa 3 (ezsystems/ezplatform-kernel, ibexa/* 3.x)
 
   <details><summary>✅ Officially Supported</summary>
 
-  Composer: `se7enxweb/user` · PHP ≥ 8.4 · License: (GPL-2.0-only or proprietary) · PHP · Fork of `ibexa/user`
+  Composer: `se7enxweb/user` · PHP ≥ 8.4 · License: GPL-2.0-or-later · PHP · Fork of `ibexa/user`
 
   </details>
 
@@ -2094,6 +2080,18 @@ Documentation, tutorials, examples and conference material for the Platform line
 
   </details>
 
+- [synergy](https://github.com/se7enxweb/synergy) - 7x Synergy is the PHP Framework maintained by 7x to continue the tradition of excellence. Drop-in for symfony/symfony (same Symfony\ namespaces); Maintained lines for PHP 7.4 - 8.7 in versions 3.4, 5.4, 6.4, 7.4, 8.0 - ...
+
+  <details><summary>✅ Officially Supported</summary>
+
+  7x Synergy is the framework of the Exponential platform, maintained by 7x. It carries the Symfony framework forward line by line, with security fixes and support for current PHP versions, so that applications built on Symfony keep running on supported ...
+
+  If your project requires symfony/symfony, replace that line with se7enxweb/synergy. Projects that still require se7enxweb/symfony keep installing and updating: every version published under that name stays available, and Synergy replaces it.
+
+  Composer: `se7enxweb/synergy` · PHP ≥ 8.4.1 · License: MIT · PHP · Fork of `symfony/symfony` · [Packagist](https://packagist.org/packages/se7enxweb/synergy)
+
+  </details>
+
 - [websummercamp2022](https://github.com/se7enxweb/websummercamp2022) - A temporary repository containing material for participants of the workshop Asynchronous Applications with Symfony at Web Summer Camp 2022.
 
   <details><summary>☑️ Officially Approved</summary>
@@ -2120,7 +2118,7 @@ Recipes, installers, coding standards, Docker and Vagrant setups, CI workflows a
 
   This package doesn't follow strict SemVer BC promise due to maintenance reasons. Backward compatibility is guaranteed within a single minor release, instead of a major one.
 
-  Composer: `se7enxweb/code-style` · PHP ≥ 7.4 below 8.8 · License: (GPL-2.0-only or proprietary) · PHP · Fork of `ibexa/code-style`
+  Composer: `se7enxweb/code-style` · PHP ≥ 7.4 below 8.8 · License: GPL-2.0-or-later · PHP · Fork of `ibexa/code-style`
 
   </details>
 
@@ -2356,7 +2354,7 @@ Recipes, installers, coding standards, Docker and Vagrant setups, CI workflows a
 
   To use this package, install Ibexa DXP and follow installation instructions below.
 
-  Composer: `se7enxweb/rector` · PHP ≥ 8.5 · License: (GPL-2.0-only or proprietary) · PHP · Fork of `ibexa/rector`
+  Composer: `se7enxweb/rector` · PHP ≥ 8.5 · License: GPL-2.0-or-later · PHP · Fork of `ibexa/rector`
 
   </details>
 
@@ -2518,7 +2516,7 @@ Bundles by Netgen: site API, information collection, remote media, enhanced sele
 
   </details>
 
-- [ibexa-fieldtype-enhanced-link](https://github.com/se7enxweb/ibexa-fieldtype-enhanced-link) - Enhanced link field type for Ibexa CMS.
+- [ibexa-fieldtype-enhanced-link](https://github.com/se7enxweb/ibexa-fieldtype-enhanced-link) - Enhanced link field type for Exponential Platform.
 
   <details><summary>🤝 Official Community Project</summary>
 
@@ -2532,7 +2530,7 @@ Bundles by Netgen: site API, information collection, remote media, enhanced sele
 
   <details><summary>🤝 Official Community Project</summary>
 
-  Composer: `se7enxweb/ibexa-forms-bundle` · License: GPL-2.0-only · PHP · Fork of `netgen/ibexa-forms-bundle`
+  Composer: `se7enxweb/ibexa-forms-bundle` · PHP ≥ 8.5 · License: GPL-2.0-only · PHP · Fork of `netgen/ibexa-forms-bundle`
 
   </details>
 
@@ -2688,7 +2686,7 @@ Bundles by Netgen: site API, information collection, remote media, enhanced sele
 
   </details>
 
-- [NetgenEnhancedSelectionBundle](https://github.com/se7enxweb/NetgenEnhancedSelectionBundle) - Netgen Enhanced Selection Bundle is an Exponential and eZ Platform bundle that provides a field type that reimplements ezselection field type.
+- [NetgenEnhancedSelectionBundle](https://github.com/se7enxweb/NetgenEnhancedSelectionBundle) - Enhanced Selection Bundle is an Exponential Platform bundle that provides a field type that reimplements ezselection field type.
 
   <details><summary>🤝 Official Community Project</summary>
 
@@ -2708,7 +2706,7 @@ Bundles by Netgen: site API, information collection, remote media, enhanced sele
 
   </details>
 
-- [NetgenInformationCollectionBundle](https://github.com/se7enxweb/NetgenInformationCollectionBundle) - Information collection alike feature for Exponential 5/eZ Platform.
+- [NetgenInformationCollectionBundle](https://github.com/se7enxweb/NetgenInformationCollectionBundle) - Information collection alike feature for Exponential Platform.
 
   <details><summary>🤝 Official Community Project</summary>
 
@@ -2832,6 +2830,8 @@ Bundles by Netgen: site API, information collection, remote media, enhanced sele
 
   Netgen Site Bundle is an eZ Platform bundle that implements common features that are used by Netgen to implement websites.
 
+  nguser_setting holds which users have activated their account. The bundle writes to it whenever an enabled user is created. Every install type of the Platform creates it.
+
   This package is not intended to be used standalone, but is instead designed to be used as a base bundle for Netgen sites based on eZ Platform, like Netgen Media Site.
 
   Composer: `se7enxweb/site-bundle` · PHP ^7.4 or ^8.0 · License: GPL-2.0-or-later · PHP · Fork of `netgen/site-bundle` · [Packagist](https://packagist.org/packages/se7enxweb/site-bundle)
@@ -2904,7 +2904,7 @@ Bundles and components by Ibexa and eZ Systems: the admin UI, REST, GraphQL, ric
 
   If you are tagging for eZPlatform 2.5.x LTS you should use the 4.x branch.
 
-  Composer: `se7enxweb/admin-ui-assets` · PHP ≥ 8.4 · License: (GPL-2.0-only or proprietary) · Shell · Fork of `ibexa/admin-ui-assets` · [Packagist](https://packagist.org/packages/se7enxweb/admin-ui-assets)
+  Composer: `se7enxweb/admin-ui-assets` · PHP ≥ 8.4 · License: GPL-2.0-or-later · Shell · Fork of `ibexa/admin-ui-assets` · [Packagist](https://packagist.org/packages/se7enxweb/admin-ui-assets)
 
   </details>
 
@@ -2914,7 +2914,7 @@ Bundles and components by Ibexa and eZ Systems: the admin UI, REST, GraphQL, ric
 
   For more information about BehatBundle, see: - Getting started - Running tests - Available features - Extending BehatBundle
 
-  Composer: `se7enxweb/behat` · PHP ≥ 8.5 · License: (GPL-2.0-only or proprietary) · PHP · Fork of `ibexa/behat`
+  Composer: `se7enxweb/behat` · PHP ≥ 8.5 · License: GPL-2.0-or-later · PHP · Fork of `ibexa/behat`
 
   </details>
 
@@ -2964,7 +2964,15 @@ Bundles and components by Ibexa and eZ Systems: the admin UI, REST, GraphQL, ric
 
   <details><summary>✅ Officially Supported</summary>
 
-  Composer: `se7enxweb/content-forms` · PHP ≥ 8.4 · License: (GPL-2.0-only or proprietary) · PHP · Fork of `ibexa/content-forms`
+  Composer: `se7enxweb/content-forms` · PHP ≥ 8.4 · License: GPL-2.0-or-later · PHP · Fork of `ibexa/content-forms`
+
+  </details>
+
+- [core](https://github.com/se7enxweb/core) - Exponential Platform DXP Core (v4/v5/v6).
+
+  <details><summary>✅ Officially Supported</summary>
+
+  Composer: `se7enxweb/exponential-platform-dxp-core` · PHP ≥ 8.4 · License: GPL-2.0-or-later · PHP · Fork of `ibexa/core` · [Packagist](https://packagist.org/packages/se7enxweb/exponential-platform-dxp-core)
 
   </details>
 
@@ -2972,7 +2980,7 @@ Bundles and components by Ibexa and eZ Systems: the admin UI, REST, GraphQL, ric
 
   <details><summary>✅ Officially Supported</summary>
 
-  Composer: `se7enxweb/core-persistence` · PHP ≥ 8.4 · License: (GPL-2.0-only or proprietary) · PHP · Fork of `ibexa/core-persistence`
+  Composer: `se7enxweb/core-persistence` · PHP ≥ 8.4 · License: GPL-2.0-or-later · PHP · Fork of `ibexa/core-persistence`
 
   </details>
 
@@ -2980,7 +2988,7 @@ Bundles and components by Ibexa and eZ Systems: the admin UI, REST, GraphQL, ric
 
   <details><summary>✅ Officially Supported</summary>
 
-  Composer: `se7enxweb/core-search` · PHP ≥ 8.4 · License: (GPL-2.0-only or proprietary) · PHP · Fork of `ibexa/core-search`
+  Composer: `se7enxweb/core-search` · PHP ≥ 8.4 · License: GPL-2.0-or-later · PHP · Fork of `ibexa/core-search`
 
   </details>
 
@@ -2994,7 +3002,7 @@ Bundles and components by Ibexa and eZ Systems: the admin UI, REST, GraphQL, ric
 
   The tag takes the following arguments: - name: ibexa.cron.job - schedule: Takes any kind of format supported by dragonmantank/cron-expression, which mimics Linux crontab format. E.g.
 
-  Composer: `se7enxweb/cron` · PHP ≥ 8.4 · License: (GPL-2.0-only or proprietary) · PHP · Fork of `ibexa/cron`
+  Composer: `se7enxweb/cron` · PHP ≥ 8.4 · License: GPL-2.0-or-later · PHP · Fork of `ibexa/cron`
 
   </details>
 
@@ -3002,7 +3010,7 @@ Bundles and components by Ibexa and eZ Systems: the admin UI, REST, GraphQL, ric
 
   <details><summary>✅ Officially Supported</summary>
 
-  Composer: `se7enxweb/design-engine` · PHP ≥ 8.4 · License: (GPL-2.0-only or proprietary) · PHP · Fork of `ibexa/design-engine`
+  Composer: `se7enxweb/design-engine` · PHP ≥ 8.4 · License: GPL-2.0-or-later · PHP · Fork of `ibexa/design-engine`
 
   </details>
 
@@ -3024,7 +3032,13 @@ Bundles and components by Ibexa and eZ Systems: the admin UI, REST, GraphQL, ric
 
   <details><summary>✅ Officially Supported</summary>
 
-  Composer: `se7enxweb/design-system-twig` · PHP ≥ 8.4 · License: (GPL-2.0-only or proprietary) · PHP · Fork of `ibexa/design-system-twig`
+  The controls of the Exponential Platform administration interface as Twig components: buttons, fields, dropdowns, tabs, alerts and more, with the browser scripts that belong to them.
+
+  This package has no style sheet and no icons. Both come with the assets of the administration interface, and so does Popper, which places the lists of the dropdowns.
+
+  It needs TwigBundle, TwigComponentBundle, WebpackEncoreBundle and the design engine of the platform.
+
+  Composer: `se7enxweb/design-system-twig` · PHP ≥ 8.4 · License: GPL-2.0-or-later · PHP · Fork of `ibexa/design-system-twig`
 
   </details>
 
@@ -3054,15 +3068,21 @@ Bundles and components by Ibexa and eZ Systems: the admin UI, REST, GraphQL, ric
 
   Provided by APIs defined on the \EzSystems\DoctrineSchema\API\SchemaExporter interface, exports given \Doctrine\DBAL\Schema object to the custom Yaml format.
 
-  Composer: `se7enxweb/doctrine-dbal-schema` · PHP ^7.1 or ^8.1 or ^8.2 · License: GPL-2.0-only · PHP · Fork of `ezsystems/doctrine-dbal-schema`
+  Composer: `se7enxweb/doctrine-dbal-schema` · PHP ^7.1 or ^8.0 · License: GPL-2.0-only · PHP · Fork of `ezsystems/doctrine-dbal-schema`
 
   </details>
 
-- [doctrine-migrations](https://github.com/se7enxweb/doctrine-migrations) - Repository of the doctrine-migrations project.
+- [doctrine-migrations](https://github.com/se7enxweb/doctrine-migrations) - Exponential Platform packages change their database tables from release to release. This Symfony bundle runs those changes.
 
   <details><summary>✅ Officially Supported</summary>
 
-  Composer: `se7enxweb/doctrine-migrations` · PHP ≥ 8.4 · License: proprietary · PHP · Fork of `ibexa/doctrine-migrations`
+  Exponential Platform packages change their database tables from release to release. This Symfony bundle runs those changes. Every change is a PHP class written for Doctrine Migrations, and a package registers it as a tagged service.
+
+  SQLite, MySQL, MariaDB and PostgreSQL are supported. Oracle (12.2 or newer) and SQL Server are prepared, but not yet tested with a real database.
+
+  Register the bundle next to Doctrine's own migrations bundle, which it needs. The order does not matter.
+
+  Composer: `se7enxweb/doctrine-migrations` · PHP ≥ 8.4 · License: GPL-2.0-or-later · PHP · Fork of `ibexa/doctrine-migrations`
 
   </details>
 
@@ -3076,7 +3096,7 @@ Bundles and components by Ibexa and eZ Systems: the admin UI, REST, GraphQL, ric
 
   Provided by APIs defined on the \Ibexa\Contracts\DoctrineSchema\SchemaExporterInterface interface, exports given \Doctrine\DBAL\Schema object to the custom Yaml format.
 
-  Composer: `se7enxweb/doctrine-schema` · PHP ≥ 8.4 · License: (GPL-2.0-only or proprietary) · PHP · Fork of `ibexa/doctrine-schema`
+  Composer: `se7enxweb/doctrine-schema` · PHP ≥ 8.4 · License: GPL-2.0-or-later · PHP · Fork of `ibexa/doctrine-schema`
 
   </details>
 
@@ -3346,7 +3366,7 @@ Bundles and components by Ibexa and eZ Systems: the admin UI, REST, GraphQL, ric
 
   <details><summary>🤝 Official Community Project</summary>
 
-  Composer: `se7enxweb/fieldtype-matrix` · PHP ≥ 8.4 · License: (GPL-2.0-only or proprietary) · PHP · Fork of `ibexa/fieldtype-matrix`
+  Composer: `se7enxweb/fieldtype-matrix` · PHP ≥ 8.4 · License: GPL-2.0-or-later · PHP · Fork of `ibexa/fieldtype-matrix`
 
   </details>
 
@@ -3354,7 +3374,7 @@ Bundles and components by Ibexa and eZ Systems: the admin UI, REST, GraphQL, ric
 
   <details><summary>✅ Officially Supported</summary>
 
-  Composer: `se7enxweb/fieldtype-query` · PHP ≥ 8.4 · License: (GPL-2.0-only or proprietary) · PHP · Fork of `ibexa/fieldtype-query`
+  Composer: `se7enxweb/fieldtype-query` · PHP ≥ 8.4 · License: GPL-2.0-or-later · PHP · Fork of `ibexa/fieldtype-query`
 
   </details>
 
@@ -3372,7 +3392,7 @@ Bundles and components by Ibexa and eZ Systems: the admin UI, REST, GraphQL, ric
 
   <details><summary>✅ Officially Supported</summary>
 
-  Composer: `se7enxweb/graphql` · PHP ≥ 8.4 · License: (GPL-2.0-only or proprietary) · PHP · Fork of `ibexa/graphql`
+  Composer: `se7enxweb/graphql` · PHP ≥ 8.4 · License: GPL-2.0-or-later · PHP · Fork of `ibexa/graphql`
 
   </details>
 
@@ -3396,7 +3416,7 @@ Bundles and components by Ibexa and eZ Systems: the admin UI, REST, GraphQL, ric
 
   <details><summary>✅ Officially Supported</summary>
 
-  Composer: `se7enxweb/http-cache` · PHP ≥ 8.4 · License: (GPL-2.0-only or proprietary) · PHP · Fork of `ibexa/http-cache`
+  Composer: `se7enxweb/http-cache` · PHP ≥ 8.4 · License: GPL-2.0-or-later · PHP · Fork of `ibexa/http-cache`
 
   </details>
 
@@ -3408,7 +3428,7 @@ Bundles and components by Ibexa and eZ Systems: the admin UI, REST, GraphQL, ric
 
   If you want to help us translate Ibexa Open Source, feel free to contribute on the Ibexa project on Crowdin.
 
-  Composer: `se7enxweb/i18n` · PHP ≥ 8.4 · License: (GPL-2.0-only or proprietary) · Shell · Fork of `ibexa/i18n`
+  Composer: `se7enxweb/i18n` · PHP ≥ 8.4 · License: GPL-2.0-or-later · Shell · Fork of `ibexa/i18n`
 
   </details>
 
@@ -3452,7 +3472,7 @@ Bundles and components by Ibexa and eZ Systems: the admin UI, REST, GraphQL, ric
 
   <details><summary>✅ Officially Supported</summary>
 
-  Composer: `se7enxweb/messenger` · PHP ≥ 8.4 · License: proprietary · PHP · Fork of `ibexa/messenger`
+  Composer: `se7enxweb/messenger` · PHP ≥ 8.4 · License: GPL-2.0-or-later · PHP · Fork of `ibexa/messenger`
 
   </details>
 
@@ -3460,7 +3480,7 @@ Bundles and components by Ibexa and eZ Systems: the admin UI, REST, GraphQL, ric
 
   <details><summary>✅ Officially Supported</summary>
 
-  Composer: `se7enxweb/notifications` · PHP ≥ 8.4 · License: (GPL-2.0-only or proprietary) · PHP · Fork of `ibexa/notifications`
+  Composer: `se7enxweb/notifications` · PHP ≥ 8.4 · License: GPL-2.0-or-later · PHP · Fork of `ibexa/notifications`
 
   </details>
 
@@ -3494,7 +3514,7 @@ Bundles and components by Ibexa and eZ Systems: the admin UI, REST, GraphQL, ric
 
   To use it in your project, add it using Composer: ⏩ composer require ibexa/polyfill-php82
 
-  Composer: `se7enxweb/polyfill-php82` · PHP ≥ 7.4 below 8.8 · License: (GPL-2.0-only or proprietary) · PHP · Fork of `ibexa/polyfill-php82`
+  Composer: `se7enxweb/polyfill-php82` · PHP ≥ 7.4 below 8.8 · License: GPL-2.0-or-later · PHP · Fork of `ibexa/polyfill-php82`
 
   </details>
 
@@ -3502,7 +3522,7 @@ Bundles and components by Ibexa and eZ Systems: the admin UI, REST, GraphQL, ric
 
   <details><summary>✅ Officially Supported</summary>
 
-  Composer: `se7enxweb/post-install` · PHP ≥ 8.4 · License: (GPL-2.0-only or proprietary) · PHP · Fork of `ibexa/post-install`
+  Composer: `se7enxweb/post-install` · PHP ≥ 8.4 · License: GPL-2.0-or-later · PHP · Fork of `ibexa/post-install`
 
   </details>
 
@@ -3520,7 +3540,7 @@ Bundles and components by Ibexa and eZ Systems: the admin UI, REST, GraphQL, ric
 
   <details><summary>✅ Officially Supported</summary>
 
-  Composer: `se7enxweb/rest` · PHP ≥ 8.4 · License: (GPL-2.0-only or proprietary) · PHP · Fork of `ibexa/rest`
+  Composer: `se7enxweb/rest` · PHP ≥ 8.4 · License: GPL-2.0-or-later · PHP · Fork of `ibexa/rest`
 
   </details>
 
@@ -3528,7 +3548,7 @@ Bundles and components by Ibexa and eZ Systems: the admin UI, REST, GraphQL, ric
 
   <details><summary>✅ Officially Supported</summary>
 
-  Composer: `se7enxweb/search` · PHP ≥ 8.4 · License: (GPL-2.0-only or proprietary) · PHP · Fork of `ibexa/search`
+  Composer: `se7enxweb/search` · PHP ≥ 8.4 · License: GPL-2.0-or-later · PHP · Fork of `ibexa/search`
 
   </details>
 
@@ -3542,7 +3562,7 @@ Bundles and components by Ibexa and eZ Systems: the admin UI, REST, GraphQL, ric
 
   To contribute to this bundle, make sure to run both unit and integration tests (from the ezplatform-kernel repository).
 
-  Composer: `se7enxweb/solr` · PHP ≥ 8.4 · License: (GPL-2.0-only or proprietary) · PHP · Fork of `ibexa/solr`
+  Composer: `se7enxweb/solr` · PHP ≥ 8.4 · License: GPL-2.0-or-later · PHP · Fork of `ibexa/solr`
 
   </details>
 
@@ -3550,7 +3570,7 @@ Bundles and components by Ibexa and eZ Systems: the admin UI, REST, GraphQL, ric
 
   <details><summary>✅ Officially Supported</summary>
 
-  Composer: `se7enxweb/standard-design` · PHP ≥ 8.4 · License: (GPL-2.0-only or proprietary) · PHP · Fork of `ibexa/standard-design`
+  Composer: `se7enxweb/standard-design` · PHP ≥ 8.4 · License: GPL-2.0-or-later · PHP · Fork of `ibexa/standard-design`
 
   </details>
 
@@ -3572,7 +3592,7 @@ Bundles and components by Ibexa and eZ Systems: the admin UI, REST, GraphQL, ric
 
   This bundle provides information about the system Ibexa DXP is running on, intended to help system administrators and Support engineers.
 
-  Composer: `se7enxweb/system-info` · PHP ≥ 8.4 · License: (GPL-2.0-only or proprietary) · PHP · Fork of `ibexa/system-info` · [Packagist](https://packagist.org/packages/se7enxweb/system-info)
+  Composer: `se7enxweb/system-info` · PHP ≥ 8.4 · License: GPL-2.0-or-later · PHP · Fork of `ibexa/system-info` · [Packagist](https://packagist.org/packages/se7enxweb/system-info)
 
   </details>
 
@@ -3594,6 +3614,14 @@ Bundles and components by Ibexa and eZ Systems: the admin UI, REST, GraphQL, ric
 
   </details>
 
+- [test-core](https://github.com/se7enxweb/test-core) - This package is considered both internal and experimental, and may change without notice.
+
+  <details><summary>✅ Officially Supported</summary>
+
+  Composer: `se7enxweb/test-core` · PHP ≥ 8.5 · License: GPL-2.0-or-later · PHP · Fork of `ibexa/test-core`
+
+  </details>
+
 - [test-rest](https://github.com/se7enxweb/test-rest) - This package is considered both internal and experimental, and may change without notice.
 
   <details><summary>✅ Officially Supported</summary>
@@ -3604,7 +3632,7 @@ Bundles and components by Ibexa and eZ Systems: the admin UI, REST, GraphQL, ric
 
   The Test case class needs to override getEndpointsToTest static method which should yield EndpointRequestDefinition describing what endpoints and how you want to test.
 
-  Composer: `se7enxweb/test-rest` · PHP ≥ 8.5 · License: (GPL-2.0-only or proprietary) · PHP · Fork of `ibexa/test-rest`
+  Composer: `se7enxweb/test-rest` · PHP ≥ 8.5 · License: GPL-2.0-or-later · PHP · Fork of `ibexa/test-rest`
 
   </details>
 
@@ -3626,7 +3654,7 @@ Bundles and components by Ibexa and eZ Systems: the admin UI, REST, GraphQL, ric
 
   <details><summary>✅ Officially Supported</summary>
 
-  Composer: `se7enxweb/twig-components` · PHP ≥ 8.4 · License: (GPL-2.0-only or proprietary) · PHP · Fork of `ibexa/twig-components`
+  Composer: `se7enxweb/twig-components` · PHP ≥ 8.4 · License: GPL-2.0-or-later · PHP · Fork of `ibexa/twig-components`
 
   </details>
 
@@ -4964,6 +4992,16 @@ Symfony bundles and components, Doctrine, Twig, GraphQL, OpenAPI, Flysystem and 
 
   </details>
 
+- [client-common](https://github.com/se7enxweb/client-common) - Se7enxweb/client-common: php-http/client-common 2.7 with its security corrections, for projects on Symfony 3.4.
+
+  <details><summary>⏳ Status pending</summary>
+
+  If you discover any security related issues, please contact us at . That address belongs to the original package, where the code comes from.
+
+  Composer: `se7enxweb/client-common` · PHP ^7.1 or ^8.0 · License: MIT · PHP · Fork of `php-http/client-common`
+
+  </details>
+
 - [composer-authstore-plugin](https://github.com/se7enxweb/composer-authstore-plugin) - The AuthStore plugin gives you the ability to store the credentials in a separate file. That way you do not need to enter your credentials every time you run composer.
 
   <details><summary>☑️ Officially Approved</summary>
@@ -5313,18 +5351,6 @@ Symfony bundles and components, Doctrine, Twig, GraphQL, OpenAPI, Flysystem and 
   The tool is based on PHP Coding Standards Fixer and the contributing process is very similar. I see no sense in re-doing it so far.
 
   Composer: `umpirsky/symfony-upgrade-fixer` · PHP ≥ 5.4 · License: MIT · PHP · Fork of `umpirsky/Symfony-Upgrade-Fixer`
-
-  </details>
-
-- [synergy](https://github.com/se7enxweb/synergy) - 7x Synergy is the PHP Framework maintained by 7x to continue the tradition of excellence. Drop-in for symfony/symfony (same Symfony\ namespaces); Maintained lines for PHP 7.4 - 8.7 in versions 3.4, 5.4, 6.4, 7.4, 8.x.
-
-  <details><summary>✅ Officially Supported</summary>
-
-  7x Synergy is the framework of the Exponential platform, maintained by 7x. It carries the Symfony framework forward line by line, with security fixes and support for current PHP versions, so that applications built on Symfony keep running on supported ...
-
-  If your project requires symfony/symfony, replace that line with se7enxweb/synergy. Projects that still require se7enxweb/symfony keep installing and updating: every version published under that name stays available, and Synergy replaces it.
-
-  Composer: `se7enxweb/synergy` · PHP ≥ 8.4.1 · License: MIT · PHP · Fork of `symfony/symfony`
 
   </details>
 
