@@ -172,7 +172,7 @@
   {
    "id": "p-docs",
    "title": "Documentation",
-   "words": "\\bdocs?\\b|documentation|tutorial|summercamp|summit|cookbook|example",
+   "words": "^(?!synergy ).*(\\bdocs?\\b|documentation|tutorial|summercamp|summit|cookbook|example)",
    "names": [
     "docs$",
     "^summercamp",
