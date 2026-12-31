@@ -22,7 +22,7 @@
  "primary_by_category": {
   "Community bundles": 104,
   "Distributions and kernels": 47,
-  "Documentation": 13,
+  "Documentation": 12,
   "Ibexa 3 and eZ Platform 3": 17,
   "Ibexa 4": 17,
   "Ibexa 5": 7,
@@ -31,7 +31,7 @@
   "Legacy bridge": 9,
   "Netgen bundles": 41,
   "Platform 5 (Symfony kernel 5.x)": 7,
-  "Symfony-side libraries": 35,
+  "Symfony-side libraries": 36,
   "Tooling and development": 27,
   "eZ Platform 1": 8,
   "eZ Platform 2": 25

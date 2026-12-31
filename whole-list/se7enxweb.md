@@ -4,7 +4,7 @@ The home of 7x and Exponential: the kernel, Exponential Layouts, Velocity, the S
 
 Back to the [whole list](../WHOLE_LIST.md) or the [curated list](../README.md).
 
-Contents: [Distributions and kernels (47)](#distributions-and-kernels) · [Legacy bridge (9)](#legacy-bridge) · [Layouts and content browser (24)](#layouts-and-content-browser) · [Ibexa 5 (7)](#ibexa-5) · [Ibexa 4 (17)](#ibexa-4) · [Ibexa 3 and eZ Platform 3 (17)](#ibexa-3-and-ez-platform-3) · [eZ Platform 2 (25)](#ez-platform-2) · [eZ Platform 1 (8)](#ez-platform-1) · [Platform 5 (Symfony kernel 5.x) (7)](#platform-5-symfony-kernel-5x) · [Documentation (13)](#documentation) · [Tooling and development (27)](#tooling-and-development) · [Netgen bundles (41)](#netgen-bundles) · [Ibexa and eZ Systems bundles (72)](#ibexa-and-ez-systems-bundles) · [Community bundles (104)](#community-bundles) · [Symfony-side libraries (35)](#symfony-side-libraries)
+Contents: [Distributions and kernels (47)](#distributions-and-kernels) · [Legacy bridge (9)](#legacy-bridge) · [Layouts and content browser (24)](#layouts-and-content-browser) · [Ibexa 5 (7)](#ibexa-5) · [Ibexa 4 (17)](#ibexa-4) · [Ibexa 3 and eZ Platform 3 (17)](#ibexa-3-and-ez-platform-3) · [eZ Platform 2 (25)](#ez-platform-2) · [eZ Platform 1 (8)](#ez-platform-1) · [Platform 5 (Symfony kernel 5.x) (7)](#platform-5-symfony-kernel-5x) · [Documentation (12)](#documentation) · [Tooling and development (27)](#tooling-and-development) · [Netgen bundles (41)](#netgen-bundles) · [Ibexa and eZ Systems bundles (72)](#ibexa-and-ez-systems-bundles) · [Community bundles (104)](#community-bundles) · [Symfony-side libraries (36)](#symfony-side-libraries)
 
 ## Distributions and kernels
 
@@ -207,7 +207,6 @@ Contents: [Distributions and kernels (47)](#distributions-and-kernels) · [Legac
 - ☑️ [summercamp-2016](https://github.com/se7enxweb/summercamp-2016) - Repository with all workshops presented at Web Summer Camp 2016.
 - ☑️ [summit-2025-rector](https://github.com/se7enxweb/summit-2025-rector) - Ibexa Summit 2025 Rector talk materials.
 - ☑️ [summit-2025-search](https://github.com/se7enxweb/summit-2025-search) - No description.
-- ✅ [synergy](https://github.com/se7enxweb/synergy) - 7x Synergy is the PHP Framework maintained by 7x to continue the tradition of excellence.
 - ☑️ [websummercamp2022](https://github.com/se7enxweb/websummercamp2022) - No description.
 
 ## Tooling and development
@@ -500,6 +499,7 @@ Contents: [Distributions and kernels (47)](#distributions-and-kernels) · [Legac
 - ✅ [symfony-error-handler](https://github.com/se7enxweb/symfony-error-handler) - 7x Symfony composer package which provides tools to manage errors and ease debugging PHP code;.
 - ✅ [symfony-mime](https://github.com/se7enxweb/symfony-mime) - Allows manipulating MIME messages.
 - ☑️ [Symfony-Upgrade-Fixer](https://github.com/se7enxweb/Symfony-Upgrade-Fixer) - Analyzes your Symfony project and tries to make it compatible with the new version of Symfony framework.
+- ✅ [synergy](https://github.com/se7enxweb/synergy) - 7x Synergy is the PHP Framework maintained by 7x to continue the tradition of excellence.
 - ✅ [Twig](https://github.com/se7enxweb/Twig) - 7x Twig, the flexible, fast, and secure template language for PHP. V2.x Compatible With PHP 8.x //.
 - ☑️ [VCSLiveViewer](https://github.com/se7enxweb/VCSLiveViewer) - No description.
 - ☑️ [wikidata](https://github.com/se7enxweb/wikidata) - A PHP client for working with Wikidata API.

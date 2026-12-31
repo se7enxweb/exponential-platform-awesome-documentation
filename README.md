@@ -396,7 +396,7 @@ The Exponential Platform distributions (Legacy, Nexus, DXP) with their skeletons
 
   Moving a site from one line to the next is described in chapter 11 of the book.
 
-  Composer: `se7enxweb/exponential-platform-nexus` · PHP ≥ 8.4 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/exponential-platform-nexus)
+  Composer: `se7enxweb/exponential-platform-nexus` · PHP ≥ 8.4.1 · License: GPL-2.0-or-later · PHP · [Packagist](https://packagist.org/packages/se7enxweb/exponential-platform-nexus)
 
   </details>
 
@@ -2077,18 +2077,6 @@ Documentation, tutorials, examples and conference material for the Platform line
   <details><summary>☑️ Officially Approved</summary>
 
   PHP · Fork of `ibexa/summit-2025-search`
-
-  </details>
-
-- [synergy](https://github.com/se7enxweb/synergy) - 7x Synergy is the PHP Framework maintained by 7x to continue the tradition of excellence. Drop-in for symfony/symfony (same Symfony\ namespaces); Maintained lines for PHP 7.4 - 8.7 in versions 3.4, 5.4, 6.4, 7.4, 8.0 - ...
-
-  <details><summary>✅ Officially Supported</summary>
-
-  7x Synergy is the framework of the Exponential platform, maintained by 7x. It carries the Symfony framework forward line by line, with security fixes and support for current PHP versions, so that applications built on Symfony keep running on supported ...
-
-  If your project requires symfony/symfony, replace that line with se7enxweb/synergy. Projects that still require se7enxweb/symfony keep installing and updating: every version published under that name stays available, and Synergy replaces it.
-
-  Composer: `se7enxweb/synergy` · PHP ≥ 8.4.1 · License: MIT · PHP · Fork of `symfony/symfony` · [Packagist](https://packagist.org/packages/se7enxweb/synergy)
 
   </details>
 
@@ -5351,6 +5339,18 @@ Symfony bundles and components, Doctrine, Twig, GraphQL, OpenAPI, Flysystem and 
   The tool is based on PHP Coding Standards Fixer and the contributing process is very similar. I see no sense in re-doing it so far.
 
   Composer: `umpirsky/symfony-upgrade-fixer` · PHP ≥ 5.4 · License: MIT · PHP · Fork of `umpirsky/Symfony-Upgrade-Fixer`
+
+  </details>
+
+- [synergy](https://github.com/se7enxweb/synergy) - 7x Synergy is the PHP Framework maintained by 7x to continue the tradition of excellence. Drop-in for symfony/symfony (same Symfony\ namespaces); Maintained lines for PHP 7.4 - 8.7 in versions 3.4, 5.4, 6.4, 7.4, 8.0 - ...
+
+  <details><summary>✅ Officially Supported</summary>
+
+  7x Synergy is the framework of the Exponential platform, maintained by 7x. It carries the Symfony framework forward line by line, with security fixes and support for current PHP versions, so that applications built on Symfony keep running on supported ...
+
+  If your project requires symfony/symfony, replace that line with se7enxweb/synergy. Projects that still require se7enxweb/symfony keep installing and updating: every version published under that name stays available, and Synergy replaces it.
+
+  Composer: `se7enxweb/synergy` · PHP ≥ 8.4.1 · License: MIT · PHP · Fork of `symfony/symfony` · [Packagist](https://packagist.org/packages/se7enxweb/synergy)
 
   </details>
 
