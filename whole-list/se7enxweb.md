@@ -1,10 +1,10 @@
 # se7enxweb
 
-The home of 7x and Exponential: the kernel, Exponential Layouts, Velocity, the SDKs, every maintained extension and the forks 7x keeps alive. 452 of its public repositories belong to this list; see [github.com/se7enxweb](https://github.com/se7enxweb) for the account.
+The home of 7x and Exponential: the kernel, Exponential Layouts, Velocity, the SDKs, every maintained extension and the forks 7x keeps alive. 453 of its public repositories belong to this list; see [github.com/se7enxweb](https://github.com/se7enxweb) for the account.
 
 Back to the [whole list](../WHOLE_LIST.md) or the [curated list](../README.md).
 
-Contents: [Distributions and kernels (47)](#distributions-and-kernels) · [Legacy bridge (9)](#legacy-bridge) · [Layouts and content browser (24)](#layouts-and-content-browser) · [Ibexa 5 (7)](#ibexa-5) · [Ibexa 4 (17)](#ibexa-4) · [Ibexa 3 and eZ Platform 3 (19)](#ibexa-3-and-ez-platform-3) · [eZ Platform 2 (25)](#ez-platform-2) · [eZ Platform 1 (8)](#ez-platform-1) · [Platform 5 (Symfony kernel 5.x) (7)](#platform-5-symfony-kernel-5x) · [Documentation (12)](#documentation) · [Tooling and development (27)](#tooling-and-development) · [Netgen bundles (41)](#netgen-bundles) · [Ibexa and eZ Systems bundles (70)](#ibexa-and-ez-systems-bundles) · [Community bundles (104)](#community-bundles) · [Symfony-side libraries (35)](#symfony-side-libraries)
+Contents: [Distributions and kernels (47)](#distributions-and-kernels) · [Legacy bridge (9)](#legacy-bridge) · [Layouts and content browser (24)](#layouts-and-content-browser) · [Ibexa 5 (7)](#ibexa-5) · [Ibexa 4 (17)](#ibexa-4) · [Ibexa 3 and eZ Platform 3 (17)](#ibexa-3-and-ez-platform-3) · [eZ Platform 2 (25)](#ez-platform-2) · [eZ Platform 1 (8)](#ez-platform-1) · [Platform 5 (Symfony kernel 5.x) (7)](#platform-5-symfony-kernel-5x) · [Documentation (13)](#documentation) · [Tooling and development (27)](#tooling-and-development) · [Netgen bundles (41)](#netgen-bundles) · [Ibexa and eZ Systems bundles (72)](#ibexa-and-ez-systems-bundles) · [Community bundles (104)](#community-bundles) · [Symfony-side libraries (35)](#symfony-side-libraries)
 
 ## Distributions and kernels
 
@@ -81,7 +81,7 @@ Contents: [Distributions and kernels (47)](#distributions-and-kernels) · [Legac
 - 🤝 [layouts-ezplatform-relation-list-query](https://github.com/se7enxweb/layouts-ezplatform-relation-list-query) - This bundle provides Exponential Platform Layouts query that makes it possible to add items to block via relation list field type available ...
 - 🤝 [layouts-ezplatform-site-api](https://github.com/se7enxweb/layouts-ezplatform-site-api) - Exponential Platform Layouts & eZ Platform Site API integration.
 - 🤝 [layouts-ezplatform-tags-query](https://github.com/se7enxweb/layouts-ezplatform-tags-query) - This bundle provides Exponential Platform Layouts query that makes it possible to add items to block via Tags field type available in any ...
-- 🤝 [layouts-ibexa](https://github.com/se7enxweb/layouts-ibexa) - Exponential Platform Layouts & Ibexa DXP integration.
+- 🤝 [layouts-ibexa](https://github.com/se7enxweb/layouts-ibexa) - Exponential Platform Layouts & Exponential Platform DXP integration.
 - 🤝 [layouts-ibexa-relation-list-query](https://github.com/se7enxweb/layouts-ibexa-relation-list-query) - This bundle provides Exponential Platform Layouts query that makes it possible to add items to block via relation list field type available ...
 - 🤝 [layouts-ibexa-site-api](https://github.com/se7enxweb/layouts-ibexa-site-api) - Exponential Platform Layouts & Ibexa Site API integration.
 - 🤝 [layouts-ibexa-tags-query](https://github.com/se7enxweb/layouts-ibexa-tags-query) - This bundle provides Exponential Platform Layouts query that makes it possible to add items to block via Tags field type available in any ...
@@ -128,7 +128,6 @@ Contents: [Distributions and kernels (47)](#distributions-and-kernels) · [Legac
 ## Ibexa 3 and eZ Platform 3
 
 - ✅ [admin-ui](https://github.com/se7enxweb/admin-ui) - No description.
-- ✅ [core](https://github.com/se7enxweb/core) - Exponential Platform DXP (Core v4/v5/v6).
 - 🤝 [ezplatform-advanced-search](https://github.com/se7enxweb/ezplatform-advanced-search) - No description.
 - 🤝 [ezplatform-automated-translation](https://github.com/se7enxweb/ezplatform-automated-translation) - No description.
 - ☑️ [ezplatform-com](https://github.com/se7enxweb/ezplatform-com) - Choose.exponential.earth - The Exponential Developer Hub for the Open Source PHP CMS Exponential Platform.
@@ -143,7 +142,6 @@ Contents: [Distributions and kernels (47)](#distributions-and-kernels) · [Legac
 - ☑️ [ezplatform-sylius](https://github.com/se7enxweb/ezplatform-sylius) - EZ Platform and Sylius eCommerce integration.
 - 🤝 [mediata-ezpage-fieldtype-bundle](https://github.com/se7enxweb/mediata-ezpage-fieldtype-bundle) - Exponential Platform v4 / Ibexa4 eZ Flow / eZ Page FieldType Bundle (Tested as working) via 7x NG Admin UI and Pure Symfony Ibexa4 Use.
 - 🤝 [NetgenEzFormsBundle](https://github.com/se7enxweb/NetgenEzFormsBundle) - Integration of Symfony's Form component with Exponential / eZ Platform Public API.
-- ✅ [test-core](https://github.com/se7enxweb/test-core) - No description.
 - ✅ [translations](https://github.com/se7enxweb/translations) - No description.
 - ✅ [user](https://github.com/se7enxweb/user) - No description.
 
@@ -209,6 +207,7 @@ Contents: [Distributions and kernels (47)](#distributions-and-kernels) · [Legac
 - ☑️ [summercamp-2016](https://github.com/se7enxweb/summercamp-2016) - Repository with all workshops presented at Web Summer Camp 2016.
 - ☑️ [summit-2025-rector](https://github.com/se7enxweb/summit-2025-rector) - Ibexa Summit 2025 Rector talk materials.
 - ☑️ [summit-2025-search](https://github.com/se7enxweb/summit-2025-search) - No description.
+- ✅ [synergy](https://github.com/se7enxweb/synergy) - 7x Synergy is the PHP Framework maintained by 7x to continue the tradition of excellence.
 - ☑️ [websummercamp2022](https://github.com/se7enxweb/websummercamp2022) - No description.
 
 ## Tooling and development
@@ -252,7 +251,7 @@ Contents: [Distributions and kernels (47)](#distributions-and-kernels) · [Legac
 - 🤝 [HtmlPdfApiBundle](https://github.com/se7enxweb/HtmlPdfApiBundle) - HTMLPDFAPI provides an easy way for generating PDF documents from HTML code.
 - 🤝 [ibexa-2fa-bundle](https://github.com/se7enxweb/ibexa-2fa-bundle) - No description.
 - 🤝 [ibexa-admin-ui-extra](https://github.com/se7enxweb/ibexa-admin-ui-extra) - Netgen's extra bits for Ibexa CMS Admin UI.
-- 🤝 [ibexa-fieldtype-enhanced-link](https://github.com/se7enxweb/ibexa-fieldtype-enhanced-link) - Enhanced link field type for Ibexa CMS.
+- 🤝 [ibexa-fieldtype-enhanced-link](https://github.com/se7enxweb/ibexa-fieldtype-enhanced-link) - Enhanced link field type for Exponential Platform.
 - 🤝 [ibexa-forms-bundle](https://github.com/se7enxweb/ibexa-forms-bundle) - Integration of Symfony's Form component with Ibexa Platform Public API.
 - 🤝 [ibexa-scheduled-visibility](https://github.com/se7enxweb/ibexa-scheduled-visibility) - Content visibility scheduling for Ibexa CMS.
 - 🤝 [ibexa-search-extra](https://github.com/se7enxweb/ibexa-search-extra) - 7x's extra search bits for Exponential Platform / Ibexa CMS.
@@ -267,9 +266,9 @@ Contents: [Distributions and kernels (47)](#distributions-and-kernels) · [Legac
 - 🤝 [NetgenBirthdayBundle](https://github.com/se7enxweb/NetgenBirthdayBundle) - This bundle provides an Exponential / eZ Platform field type that stores the date in the format of YYYY-MM-DD in the attribute data_text ...
 - 🤝 [NetgenContentTypeListBundle](https://github.com/se7enxweb/NetgenContentTypeListBundle) - Netgen Content Type List Bundle is an Exponential and eZ Platform bundle that provides a field type to select and store a list of content ...
 - 🤝 [NetgenEnhancedBinaryFileBundle](https://github.com/se7enxweb/NetgenEnhancedBinaryFileBundle) - Netgen Enhanced Binary FIle Bundle is an eZ Platform bundle that provides a field type that reimplements ezbinaryfile field type.
-- 🤝 [NetgenEnhancedSelectionBundle](https://github.com/se7enxweb/NetgenEnhancedSelectionBundle) - Netgen Enhanced Selection Bundle is an Exponential and eZ Platform bundle that provides a field type that reimplements ezselection field ...
+- 🤝 [NetgenEnhancedSelectionBundle](https://github.com/se7enxweb/NetgenEnhancedSelectionBundle) - Enhanced Selection Bundle is an Exponential Platform bundle that provides a field type that reimplements ezselection field type.
 - 🤝 [NetgenHybridApproachBundle](https://github.com/se7enxweb/NetgenHybridApproachBundle) - Exponential Summer Camp 2014 workshop repo.
-- 🤝 [NetgenInformationCollectionBundle](https://github.com/se7enxweb/NetgenInformationCollectionBundle) - Information collection alike feature for Exponential 5/eZ Platform.
+- 🤝 [NetgenInformationCollectionBundle](https://github.com/se7enxweb/NetgenInformationCollectionBundle) - Information collection alike feature for Exponential Platform.
 - 🤝 [NetgenOpenGraphBundle](https://github.com/se7enxweb/NetgenOpenGraphBundle) - Netgen Open Graph Bundle is an Exponential and eZ Platform bundle that allows simple integration with Open Graph protocol.
 - 🤝 [NetgenRemoteMediaBundle](https://github.com/se7enxweb/NetgenRemoteMediaBundle) - Netgen Remote Media Bundle is an eZ Platform and Exponential extension providing field type which supports remote resource providers such ...
 - 🤝 [NetgenRichTextDataTypeBundle](https://github.com/se7enxweb/NetgenRichTextDataTypeBundle) - 7x Netgen RichText datatype bundle allows Exponential to work with rich text (ezrichtext) field type available in eZ Platform.
@@ -295,6 +294,7 @@ Contents: [Distributions and kernels (47)](#distributions-and-kernels) · [Legac
 - ☑️ [bundle-generator](https://github.com/se7enxweb/bundle-generator) - Symfony Bundle generator for Ibexa DXP based projects.
 - ☑️ [compatibility-layer](https://github.com/se7enxweb/compatibility-layer) - No description.
 - ✅ [content-forms](https://github.com/se7enxweb/content-forms) - No description.
+- ✅ [core](https://github.com/se7enxweb/core) - Exponential Platform DXP Core (v4/v5/v6).
 - ✅ [core-persistence](https://github.com/se7enxweb/core-persistence) - No description.
 - ✅ [core-search](https://github.com/se7enxweb/core-search) - No description.
 - ✅ [cron](https://github.com/se7enxweb/cron) - No description.
@@ -354,6 +354,7 @@ Contents: [Distributions and kernels (47)](#distributions-and-kernels) · [Legac
 - ✅ [system-info](https://github.com/se7enxweb/system-info) - 7x Exponential Platform DXP System Info Bundle.
 - ☑️ [taggify](https://github.com/se7enxweb/taggify) - Small library to create tags by typing.
 - ✅ [templated-uri-router](https://github.com/se7enxweb/templated-uri-router) - No description.
+- ✅ [test-core](https://github.com/se7enxweb/test-core) - No description.
 - ✅ [test-rest](https://github.com/se7enxweb/test-rest) - No description.
 - ☑️ [ts-config-ibexa](https://github.com/se7enxweb/ts-config-ibexa) - No description.
 - ✅ [twig-components](https://github.com/se7enxweb/twig-components) - Exponential Platform / Ibexa Twig Components is a bundle that enables dynamic component registration and rendering in Exponential Platform ...
@@ -468,6 +469,7 @@ Contents: [Distributions and kernels (47)](#distributions-and-kernels) · [Legac
 ## Symfony-side libraries
 
 - ☑️ [cli](https://github.com/se7enxweb/cli) - The unified tool for managing your Platform.sh services from the command line.
+- [client-common](https://github.com/se7enxweb/client-common) - Se7enxweb/client-common: php-http/client-common 2.7 with its security corrections, for projects on Symfony 3.4.
 - ☑️ [composer-authstore-plugin](https://github.com/se7enxweb/composer-authstore-plugin) - Composer Authstore plugin.
 - ✅ [ComposerParameterHandler](https://github.com/se7enxweb/ComposerParameterHandler) - Composer script handling your ignored parameter file.
 - ✅ [doctrine-orm](https://github.com/se7enxweb/doctrine-orm) - Doctrine Object Relational Mapper (ORM).
@@ -498,7 +500,6 @@ Contents: [Distributions and kernels (47)](#distributions-and-kernels) · [Legac
 - ✅ [symfony-error-handler](https://github.com/se7enxweb/symfony-error-handler) - 7x Symfony composer package which provides tools to manage errors and ease debugging PHP code;.
 - ✅ [symfony-mime](https://github.com/se7enxweb/symfony-mime) - Allows manipulating MIME messages.
 - ☑️ [Symfony-Upgrade-Fixer](https://github.com/se7enxweb/Symfony-Upgrade-Fixer) - Analyzes your Symfony project and tries to make it compatible with the new version of Symfony framework.
-- ✅ [synergy](https://github.com/se7enxweb/synergy) - 7x Synergy is the PHP Framework maintained by 7x to continue the tradition of excellence.
 - ✅ [Twig](https://github.com/se7enxweb/Twig) - 7x Twig, the flexible, fast, and secure template language for PHP. V2.x Compatible With PHP 8.x //.
 - ☑️ [VCSLiveViewer](https://github.com/se7enxweb/VCSLiveViewer) - No description.
 - ☑️ [wikidata](https://github.com/se7enxweb/wikidata) - A PHP client for working with Wikidata API.
