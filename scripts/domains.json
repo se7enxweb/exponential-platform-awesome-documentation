@@ -3,6 +3,14 @@
  "rules": [
   {
    "domain": "platform",
+   "why": "topic: exponential-platform-bundle",
+   "topics": [
+    "exponential-platform-bundle"
+   ],
+   "strong": true
+  },
+  {
+   "domain": "platform",
    "why": "name: Platform distribution, legacy bridge or Platform tool",
    "names": [
     "^exponential-platform",

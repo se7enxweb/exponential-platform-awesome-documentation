@@ -31,6 +31,16 @@ opens a pull request with the changes.
   concrete evidence that it cannot work or is superseded (for example a maintainer naming its replacement).
   Age or inactivity alone never makes a package deprecated: old extensions usually still work.
 
+## Topics: bundle or extension
+
+A repository carries the GitHub topic that says what it is:
+
+- `exponential-platform-bundle`: a Symfony bundle for Exponential Platform (Legacy, Nexus, DXP). It is installed
+  with Composer into the Symfony part of a Platform project.
+- `exponential-extension`: an extension for the Exponential kernel. It is installed in `extension/`.
+
+A repository that is both carries both topics. The type in `composer.json` decides, not the name.
+
 ## Pull requests
 
 - One change per pull request, with a short title that starts with `Added:`, `Updated:`, `Removed:` or `Renamed:`.
